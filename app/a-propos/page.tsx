@@ -44,6 +44,21 @@ const PROFILE_SCHEMAS = [
   {
     "@context": "https://schema.org",
     "@type": "Article",
+    headline:
+      "Outils IA vidéo : pourquoi le prix affiché n'est presque jamais le prix payé ?",
+    url: "https://www.webmarketing-com.com/outils-ia-video-pourquoi-prix-affiche-presque-jamais-prix-paye",
+    datePublished: "2026-12-09",
+    inLanguage: "fr-FR",
+    author: { "@id": PERSON_ID },
+    publisher: {
+      "@type": "Organization",
+      name: "Webmarketing & co'm",
+      url: "https://www.webmarketing-com.com",
+    },
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
     headline: "Le vrai prix des outils IA en 2026",
     url: "https://www.webmarketing-com.com/prix-outils-ia",
     datePublished: "2026-06-23",
@@ -218,6 +233,21 @@ export default function AProposPage() {
           Publications et contributions externes
         </h3>
         <ul className="space-y-3 text-slate-400 leading-relaxed list-disc list-inside marker:text-emerald-400 mb-6">
+          <li>
+            <a
+              href="https://www.webmarketing-com.com/outils-ia-video-pourquoi-prix-affiche-presque-jamais-prix-paye"
+              target="_blank"
+              rel="noopener"
+              className="text-emerald-400 hover:text-emerald-300"
+            >
+              « Outils IA vidéo : pourquoi le prix affiché n&apos;est presque
+              jamais le prix payé ? »
+            </a>
+            , article invité publié sur Webmarketing &amp; co&apos;m le
+            9 décembre 2026. Six mécanismes qui séparent le tarif annoncé du
+            montant réellement débité, à partir des relevés de
+            l&apos;Observatoire des prix.
+          </li>
           <li>
             <a
               href="https://www.webmarketing-com.com/prix-outils-ia"

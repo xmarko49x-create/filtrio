@@ -345,7 +345,8 @@ export default function HomePage() {
           </div>
           <p className="text-slate-300 leading-relaxed mb-3">
             Nos analyses sur les prix des outils IA ont été publiées par le
-            Journal du Net et Webmarketing &amp; co&apos;m.
+            Journal du Net et, à deux reprises, par Webmarketing &amp;
+            co&apos;m.
           </p>
           <div className="flex flex-wrap gap-x-6 gap-y-2 text-sm">
             <a
@@ -357,12 +358,20 @@ export default function HomePage() {
               Lire notre analyse sur le Journal du Net →
             </a>
             <a
+              href="https://www.webmarketing-com.com/outils-ia-video-pourquoi-prix-affiche-presque-jamais-prix-paye"
+              target="_blank"
+              rel="noopener"
+              className="text-emerald-400 hover:text-emerald-300"
+            >
+              Pourquoi le prix affiché n&apos;est presque jamais le prix payé →
+            </a>
+            <a
               href="https://www.webmarketing-com.com/prix-outils-ia"
               target="_blank"
               rel="noopener"
               className="text-emerald-400 hover:text-emerald-300"
             >
-              Lire notre étude sur Webmarketing &amp; co&apos;m →
+              Le vrai prix des outils IA en 2026 →
             </a>
           </div>
         </div>

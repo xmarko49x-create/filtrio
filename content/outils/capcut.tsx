@@ -38,7 +38,7 @@ export const capcutFiche: FicheData = {
     {
       question: "Combien ?",
       answer:
-        "Plan gratuit très complet (éditeur et la plupart des fonctionnalités). Abonnements relevés sur l'App Store France : Standard à 11,99 €/mois et Pro à 23,99 €/mois. Une formule annuelle à 109,99 € apparaît également, sans que l'App Store précise clairement à quel niveau elle correspond. Attention : les prix CapCut peuvent varier selon la plateforme (Web, Android, ordinateur), la région et les promotions en cours. Facturation en EUR en France.",
+        "Plan gratuit très complet (éditeur et la plupart des fonctionnalités). Dans l'application Desktop, relevé le 26/11/2026 : 23,99 €/mois, avec un premier mois à 2,39 €, ou 199,99 €/an après un essai de 7 jours. Un palier supérieur, facturé par poste, est affiché à 29,99 €/mois avec un premier mois à 17,99 €. Aucune carte ne nomme sa formule. Pour comparaison, le relevé du 24/08/2026 sur l'App Store France donnait 11,99 € et 23,99 €/mois, et 109,99 €/an : le prix dépend donc du canal où l'on s'abonne. Facturation en euros en France.",
     },
     {
       question: "Est-ce qu'on le recommande ?",

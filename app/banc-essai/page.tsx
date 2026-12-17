@@ -113,11 +113,30 @@ export default function BancEssaiPage() {
             subtitle="Tests de première main · Protocole public"
           />
         </div>
-        <p className="text-xl text-slate-400 leading-relaxed max-w-3xl">
+        <p className="text-xl text-slate-400 leading-relaxed max-w-3xl mb-6">
           Cette page rassemble les résultats bruts de nos manipulations. Elle ne
           remplace pas les tests détaillés : elle en donne le sommaire chiffré,
           et renvoie vers les preuves.
         </p>
+        <div className="bg-slate-900 border-l-2 border-emerald-500 rounded-r-xl p-6 max-w-3xl">
+          <div className="text-xs font-semibold text-emerald-400 uppercase tracking-wider mb-2">
+            Le résultat en une phrase
+          </div>
+          <p className="text-lg text-slate-100 leading-relaxed mb-3">
+            Sur le même extrait français, deux outils sur cinq ont livré un
+            fichier sous-titré sans paiement : OpusClip avec filigrane, et
+            GPT-Video sans logo, dans le cadre d&apos;un essai limité.
+          </p>
+          <p className="text-sm text-slate-400 leading-relaxed mb-0">
+            Submagic, CapCut et Klap ont produit le résultat à l&apos;écran mais
+            ont demandé un abonnement au moment de l&apos;export.{" "}
+            <a href="#resultats" className="text-emerald-400 hover:underline">
+              Voir le tableau complet
+            </a>
+            . Cette phrase et le tableau sont librement citables avec un lien
+            vers cette page.
+          </p>
+        </div>
       </section>
 
       {/* PROTOCOLE */}
@@ -192,7 +211,7 @@ export default function BancEssaiPage() {
       </section>
 
       {/* TABLEAU */}
-      <section className="max-w-5xl mx-auto px-6 py-16">
+      <section id="resultats" className="max-w-5xl mx-auto px-6 py-16 scroll-mt-24">
         <h2 className="text-3xl font-bold mb-3 tracking-tight">
           Les résultats.
         </h2>

@@ -8,13 +8,13 @@ export const elevenlabsVsHeygen: ComparatifData = {
   hero: {
     h1: "lequel choisir ?",
     tagline:
-      "Deux outils souvent comparés mais qui répondent à des besoins différents. ElevenLabs est une voix IA pure, HeyGen produit des avatars vidéo complets. Pas vraiment des concurrents frontaux, mais ils sont régulièrement mis en balance. Voici comment trancher selon ton profil.",
+      "La réponse tient en une question : as-tu besoin d'un visage à l'écran ? Si non, ElevenLabs. Si oui, HeyGen. Prix, qualité du français, limites des plans gratuits et cas où les deux se combinent : voici de quoi trancher en deux minutes.",
     tempsLecture: 6,
     lastCheck: "06/11/2026",
   },
   verdictRapide: {
     headline:
-      "ElevenLabs pour la voix. HeyGen pour la vidéo avec avatar. Ce ne sont pas vraiment des rivaux.",
+      "Pas de visage à l'écran : ElevenLabs. Un avatar qui parle : HeyGen.",
     paragraphs: [
       <>
         <strong className="text-teal-400">ElevenLabs</strong>{" "}fait une chose
@@ -26,9 +26,11 @@ export const elevenlabsVsHeygen: ComparatifData = {
         avec visage.
       </>,
       <>
-        Beaucoup d&apos;utilisateurs les comparent parce qu&apos;ils couvrent
-        tous les deux &quot;le parlé IA&quot;, mais le choix se fait sur la
-        question : ai-je besoin d&apos;un visage à l&apos;écran ou non ?
+        Si tu hésites encore, c&apos;est probablement que les deux
+        t&apos;intéressent. C&apos;est un cas fréquent, et il a une réponse :
+        les deux se combinent, la voix générée d&apos;un côté, l&apos;avatar
+        animé dessus de l&apos;autre. Le détail du montage et son coût sont
+        plus bas dans la FAQ.
       </>,
     ],
   },

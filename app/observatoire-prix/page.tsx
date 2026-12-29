@@ -22,9 +22,9 @@ import {
 } from "@/lib/observatoire";
 
 export const metadata: Metadata = {
-  title: "Observatoire des prix des outils IA vidéo, édition novembre 2026",
+  title: "Prix des outils IA vidéo : 19 tarifs datés",
   description:
-    "Les prix réels de 19 outils IA vidéo (Submagic, OpusClip, ElevenLabs, HeyGen, Runway...) relevés sur les pages officielles et datés. Devises, pièges mensuel vs annuel, modèles à crédits : ce que les pages tarifaires ne montrent pas.",
+    "Combien coûtent vraiment Submagic, OpusClip, ElevenLabs ou Runway ? 19 tarifs relevés un par un sur les pages officielles, avec leur date de vérification.",
   alternates: {
     canonical: "https://www.filtrio.fr/observatoire-prix",
   },
@@ -32,9 +32,9 @@ export const metadata: Metadata = {
     type: "website",
     locale: "fr_FR",
     siteName: "Filtrio",
-    title: "Observatoire des prix des outils IA vidéo, édition novembre 2026, Filtrio",
+    title: "Prix des outils IA vidéo : 19 tarifs datés, Filtrio",
     description:
-      "Les prix réels de 19 outils IA vidéo (Submagic, OpusClip, ElevenLabs, HeyGen, Runway...) relevés sur les pages officielles et datés. Devises, pièges mensuel vs annuel, modèles à crédits : ce que les pages tarifaires ne montrent pas.",
+      "Combien coûtent vraiment Submagic, OpusClip, ElevenLabs ou Runway ? 19 tarifs relevés un par un sur les pages officielles, avec leur date de vérification.",
     url: "/observatoire-prix",
   },
 };

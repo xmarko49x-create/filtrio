@@ -232,6 +232,17 @@ export default function PlateformeSection({
                     </Link>
                   </div>
                   <div className="text-sm text-slate-400 mb-4">{o.tagline}</div>
+                  {/* Un outil que nous avons réellement manipulé doit se
+                      distinguer d'un outil seulement documenté, ici comme dans
+                      le top 3. Sans ce repère, le lecteur n'a aucun moyen de
+                      voir la différence avant d'ouvrir la fiche. */}
+                  {o.testeLe && (
+                    <div className="mb-4">
+                      <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-300 bg-emerald-500/10 border border-emerald-500/30 px-2.5 py-1 rounded-full">
+                        Testé par Filtrio le {o.testeLe}
+                      </span>
+                    </div>
+                  )}
                   <div className="flex flex-wrap gap-2 text-xs text-slate-500 mb-5">
                     {o.priceFrom && (
                       <span className="bg-slate-800 px-2 py-0.5 rounded">

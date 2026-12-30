@@ -47,18 +47,24 @@ export default function YouTubePage() {
       <PlateformeSection
         plateforme="YouTube"
         top3Slugs={["tubebuddy", "vidiq", "opusclip"]}
+        // Ordre : les trois du podium, puis les outils que nous avons
+        // testés nous-mêmes, puis les autres. Un outil manipulé passe devant
+        // un outil seulement documenté.
+                // Ordre : demande réelle mesurée dans la Search Console
+        // (impressions par outil, export du 29/12/2026). Le podium
+        // ci-dessus reste notre recommandation, indépendante du volume.
         outilsPrioritaires={[
-          "tubebuddy",
-          "vidiq",
-          "canva",
           "submagic",
+          "heygen",
+          "elevenlabs",
+          "tubebuddy",
+          "canva",
+          "synthesia",
           "opusclip",
+          "runway",
           "descript",
           "riverside",
-          "elevenlabs",
-          "runway",
-          "synthesia",
-          "heygen",
+          "vidiq",
           "davinci",
         ]}
         comparatifsPertinents={[

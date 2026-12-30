@@ -61,17 +61,22 @@ export default function TikTokShortsPage() {
       <PlateformeSection
         plateforme="TikTok / Shorts"
         top3Slugs={["submagic", "opusclip", "elevenlabs"]}
+        // Ordre : les trois du podium, puis les outils que nous avons
+        // testés nous-mêmes, puis les autres.
+                // Ordre : demande réelle mesurée dans la Search Console
+        // (impressions par outil, export du 29/12/2026). Le podium
+        // ci-dessus reste notre recommandation, indépendante du volume.
         outilsPrioritaires={[
           "submagic",
-          "opusclip",
-          "capcut",
-          "canva",
-          "elevenlabs",
           "heygen",
-          "veed",
-          "kapwing",
+          "elevenlabs",
+          "capcut",
           "invideo",
+          "canva",
+          "opusclip",
           "runway",
+          "kapwing",
+          "veed",
         ]}
         comparatifsPertinents={[
           {

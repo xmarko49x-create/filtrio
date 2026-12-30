@@ -8,7 +8,25 @@ import { getBreadcrumbSchema } from "@/lib/schema";
 import { AuthorByline } from "@/components/AuthorByline";
 import { AuthorBio } from "@/components/AuthorBio";
 
-const LAST_UPDATED = "23/11/2026";
+const LAST_UPDATED = "30/12/2026";
+
+/**
+ * Tests de première main qui n'entrent PAS dans le tableau comparatif,
+ * parce que l'outil ne fait pas le travail mesuré par le protocole commun
+ * (une vidéo source unique, découpée et sous-titrée). Les y ranger
+ * reviendrait à comparer des choses incomparables.
+ */
+const AUTRES_TESTS = [
+  {
+    slug: "elevenlabs",
+    nom: "ElevenLabs",
+    date: "30/12/2026",
+    resume:
+      "Un texte français de 272 caractères, bourré de pièges de prononciation, lu par la voix déjà sélectionnée. Les montants en euros, la date en chiffres, le rapport 16:9 et une phrase à homographes passent sans faute, alors que l'interface déconseillait elle-même cette voix pour du français. L'extrait audio est publié sur la fiche.",
+    protocole:
+      "Synthèse vocale, pas montage vidéo : la source est un texte et non la vidéo commune. Session menée depuis un compte payant, ce que la fiche indique. Ce test ne mesure donc pas ce que livre le plan gratuit.",
+  },
+];
 
 export const metadata: Metadata = {
   title: "Banc d'essai : 5 outils vidéo IA testés sur le même fichier",
@@ -349,6 +367,51 @@ export default function BancEssaiPage() {
               main disponibles sur la page source.
             </p>
           </div>
+        </div>
+      </section>
+
+      {/* TESTS HORS PROTOCOLE COMMUN */}
+      <section className="max-w-4xl mx-auto px-6 py-16">
+        <h2 className="text-3xl font-bold mb-3 tracking-tight">
+          Nos autres tests de première main.
+        </h2>
+        <p className="text-slate-400 leading-relaxed mb-8">
+          Le tableau ci-dessus compare une seule tâche : la même vidéo passée
+          dans plusieurs outils de clips. D&apos;autres outils que nous avons
+          manipulés font un travail différent, et les y faire figurer
+          n&apos;aurait aucun sens. Ils ont leur propre protocole, et leurs
+          résultats sont ici.
+        </p>
+        <div className="space-y-4">
+          {AUTRES_TESTS.map((t) => (
+            <div
+              key={t.slug}
+              className="bg-slate-900 border border-slate-800 rounded-xl p-6"
+            >
+              <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 mb-3">
+                <Link
+                  href={`/outils/${t.slug}`}
+                  className="text-lg font-bold text-slate-100 hover:text-emerald-400 transition"
+                >
+                  {t.nom}
+                </Link>
+                <span className="text-sm text-slate-500">
+                  Testé le {t.date}
+                </span>
+              </div>
+              <p className="text-slate-300 leading-relaxed mb-3">{t.resume}</p>
+              <p className="text-sm text-slate-400 leading-relaxed mb-4">
+                <strong className="text-slate-300">Protocole :</strong>{" "}
+                {t.protocole}
+              </p>
+              <Link
+                href={`/outils/${t.slug}#test`}
+                className="text-sm font-semibold text-emerald-400 hover:underline"
+              >
+                Lire le test complet →
+              </Link>
+            </div>
+          ))}
         </div>
       </section>
 

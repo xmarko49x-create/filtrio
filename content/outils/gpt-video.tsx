@@ -79,7 +79,7 @@ export const gptVideoFiche: FicheData = {
           toi-même.
         </p>
         <p className="text-slate-400">
-          <strong className="text-slate-300">Conditions du test.</strong> Le
+          <strong className="text-slate-300">Conditions du test.</strong>{" "}Le
           test ci-dessous a été fait avec le compte gratuit standard, celui que
           tout le monde obtient à l&apos;inscription : 50 crédits et 3 exports.
           Nous n&apos;avons reçu aucun paiement pour ce test.
@@ -87,11 +87,11 @@ export const gptVideoFiche: FicheData = {
         <p>Deux repères reviennent dans les légendes :</p>
         <ul className="list-disc pl-6 space-y-2">
           <li>
-            <strong className="text-slate-100">Testé</strong> : nous avons
+            <strong className="text-slate-100">Testé</strong>{" "}: nous avons
             réellement fait l&apos;action pendant la session.
           </li>
           <li>
-            <strong className="text-slate-100">Observé</strong> : la fonction
+            <strong className="text-slate-100">Observé</strong>{" "}: la fonction
             existe à l&apos;écran, mais nous ne l&apos;avons pas utilisée. Nous
             ne portons donc aucun jugement dessus.
           </li>
@@ -221,12 +221,12 @@ export const gptVideoFiche: FicheData = {
           </h4>
           <ul className="space-y-2 list-disc pl-5">
             <li>
-              <strong className="text-slate-100">Rapide :</strong> environ 40
+              <strong className="text-slate-100">Rapide :</strong>{" "}environ 40
               secondes de traitement au total (choix des réglages, analyse,
               recadrage et export), sans compter l&apos;envoi du fichier.
             </li>
             <li>
-              <strong className="text-slate-100">Clips expliqués :</strong> 3
+              <strong className="text-slate-100">Clips expliqués :</strong>{" "}3
               clips notés de 75 à 79, chacun avec la raison de son choix
               détaillée sur huit points.
             </li>
@@ -235,7 +235,7 @@ export const gptVideoFiche: FicheData = {
               justes sur notre vidéo, accents compris.
             </li>
             <li>
-              <strong className="text-slate-100">Cadrage :</strong> deux modes,
+              <strong className="text-slate-100">Cadrage :</strong>{" "}deux modes,
               centré ou suivi du visage. Sur notre vidéo, le suivi du visage
               donne le meilleur résultat, en un clic.
             </li>
@@ -244,7 +244,7 @@ export const gptVideoFiche: FicheData = {
               possible avec le compte d&apos;essai (3 exports), sans logo.
             </li>
             <li>
-              <strong className="text-slate-100">À savoir :</strong> six
+              <strong className="text-slate-100">À savoir :</strong>{" "}six
               réglages à faire avant de lancer, ou à confier à l&apos;IA, et un
               assistant qui répond en anglais.
             </li>

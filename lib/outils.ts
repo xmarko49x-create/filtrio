@@ -172,6 +172,7 @@ export const OUTILS: Outil[] = [
     affiliateLink: "https://try.elevenlabs.io/0rlozubpip1z",
     ficheAvailable: true,
     commission: "22% récurrent 12 mois",
+    testeLe: "30/12/2026",
   },
   {
     slug: "davinci",

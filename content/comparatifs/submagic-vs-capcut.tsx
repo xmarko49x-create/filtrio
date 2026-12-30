@@ -143,7 +143,7 @@ export const submagicVsCapcut: ComparatifData = {
       <>
         <p className="mb-4">
           Nous avons fait passer{" "}
-          <strong className="text-slate-100">la même vidéo</strong> dans les
+          <strong className="text-slate-100">la même vidéo</strong>{" "}dans les
           deux outils, avec un compte gratuit de chaque côté et les réglages par
           défaut, sans aucune retouche manuelle. Ce qui est comparé, c&apos;est
           le rendu automatique.

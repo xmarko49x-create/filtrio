@@ -143,6 +143,16 @@ export default function MethodePage() {
                 celles que nous ne publions pas.
               </p>
               <p>
+                Une session suit un protocole différent, et nous le signalons
+                sur la page concernée : ElevenLabs, le 30 décembre 2026. Comme
+                il s&apos;agit de synthèse vocale et non de montage, la source
+                n&apos;est pas la vidéo commune mais un texte français conçu
+                pour concentrer les difficultés de prononciation, et la session
+                a été menée depuis un compte payant. Ce test reste donc en
+                dehors du banc d&apos;essai, qui ne compare que des offres
+                gratuites.
+              </p>
+              <p>
                 Chaque légende distingue trois statuts : ce qui a été utilisé
                 pendant le test, ce qui a seulement été observé dans
                 l&apos;interface, et ce qui est marqué payant ou consomme des
@@ -205,6 +215,13 @@ export default function MethodePage() {
                   className="text-indigo-400 hover:underline"
                 >
                   Klap
+                </Link>{" "}
+                et d&apos;
+                <Link
+                  href="/outils/elevenlabs"
+                  className="text-teal-400 hover:underline"
+                >
+                  ElevenLabs
                 </Link>
                 .
               </p>

@@ -359,7 +359,7 @@ export default function BancEssaiPage() {
         </h2>
         <div className="space-y-4 text-slate-300 leading-relaxed">
           <p>
-            <strong className="text-slate-100">Une seule vidéo.</strong> 1 min
+            <strong className="text-slate-100">Une seule vidéo.</strong>{" "}1 min
             17, un plan fixe, une seule voix, en français. Un plan fixe est un
             exercice facile pour un recadrage automatique : n&apos;en conclus
             rien sur des séquences avec mouvement ou plusieurs intervenants.

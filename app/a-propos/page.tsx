@@ -124,7 +124,7 @@ export default function AProposPage() {
           comparatifs utiles et une méthode de notation claire.
         </p>
         <p className="text-slate-400 leading-relaxed">
-          <strong className="text-slate-100">Filtrio</strong> a été créé pour
+          <strong className="text-slate-100">Filtrio</strong>{" "}a été créé pour
           proposer un site plus lisible, plus honnête et plus utile que les
           listes génériques ou les comparatifs trop vagues.
         </p>
@@ -225,7 +225,7 @@ export default function AProposPage() {
           Qui est derrière Filtrio
         </h2>
         <p className="text-slate-300 leading-relaxed mb-4">
-          <strong className="text-slate-100">Filtrio</strong> est un projet
+          <strong className="text-slate-100">Filtrio</strong>{" "}est un projet
           éditorial indépendant. Les tests, les avis et les notes publiés ici
           sont produits par la rédaction de Filtrio.
         </p>

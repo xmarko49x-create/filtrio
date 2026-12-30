@@ -140,7 +140,7 @@ export const opusclipVsSubmagic: ComparatifData = {
       <>
         <p className="mb-4">
           Le 21 août 2026, nous avons envoyé{" "}
-          <strong className="text-slate-100">la même vidéo</strong> dans les
+          <strong className="text-slate-100">la même vidéo</strong>{" "}dans les
           deux outils, le même jour, avec un compte gratuit de chaque côté et
           les réglages par défaut. Aucune retouche manuelle : ce qui est
           comparé, c&apos;est le rendu automatique, pas notre montage.

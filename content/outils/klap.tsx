@@ -57,7 +57,7 @@ export const klapFiche: FicheData = {
         <p>
           Klap transforme une vidéo longue en clips verticaux sous-titrés, note
           chaque clip et propose de les programmer sur les réseaux. Le pied de
-          page du site indique <strong>ZIGG SAS</strong> comme éditeur, une
+          page du site indique <strong>ZIGG SAS</strong>{" "}comme éditeur, une
           forme juridique française, fondée par Théo Champion et Victor
           Timsit.
         </p>
@@ -83,11 +83,11 @@ export const klapFiche: FicheData = {
         <p>Deux repères reviennent dans toutes les légendes :</p>
         <ul className="list-disc pl-6 space-y-2">
           <li>
-            <strong className="text-slate-100">Testé</strong> — nous avons
+            <strong className="text-slate-100">Testé</strong>{" "}— nous avons
             réellement fait l&apos;action pendant la session.
           </li>
           <li>
-            <strong className="text-slate-100">Observé</strong> — la fonction
+            <strong className="text-slate-100">Observé</strong>{" "}— la fonction
             existe à l&apos;écran, mais nous ne l&apos;avons pas utilisée. Nous
             ne portons donc aucun jugement dessus.
           </li>
@@ -116,7 +116,7 @@ export const klapFiche: FicheData = {
               traduction a compris « supprimer ».
               <br />
               <br />
-              <strong className="text-slate-100">Testé</strong> : la création
+              <strong className="text-slate-100">Testé</strong>{" "}: la création
               de compte et l&apos;arrivée sur cet écran, sans carte bancaire.
             </>
           }
@@ -140,7 +140,7 @@ export const klapFiche: FicheData = {
               de la même fenêtre dit pourtant « Créer des shorts ».
               <br />
               <br />
-              <strong className="text-slate-100">Testé</strong> : le dépôt du
+              <strong className="text-slate-100">Testé</strong>{" "}: le dépôt du
               fichier et le lancement avec les réglages par défaut.
             </>
           }
@@ -470,7 +470,7 @@ export const klapFiche: FicheData = {
               <br />
               <br />
               Deux choses à relever. Les trois plans sont affichés en{" "}
-              <strong className="text-slate-100">dollars</strong> — 14,50 $,
+              <strong className="text-slate-100">dollars</strong>{" "}— 14,50 $,
               39,50 $ et 94,50 $ par mois — alors que l&apos;interface est en
               français et que l&apos;éditeur est une société française. Et ces
               montants supposent le paiement annuel : l&apos;onglet

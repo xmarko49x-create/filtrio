@@ -212,11 +212,11 @@ export const opusclipFiche: FicheData = {
               </strong>{" "}
               : publier sur les réseaux sociaux, exporter en XML, dupliquer. «{" "}
               Modifier le clip » et le bouton de ratio « 9:16 » portent la
-              mention <strong className="text-slate-200">Pro</strong> — à noter
+              mention <strong className="text-slate-200">Pro</strong>{" "}— à noter
               que le clip livré gratuitement était déjà en 9:16 sans passer par
               ce bouton, la mention Pro portant sur le réglage manuel du format.
               « Améliorer et télécharger » affiche un coût de{" "}
-              <strong className="text-slate-200">82 crédits</strong> et
+              <strong className="text-slate-200">82 crédits</strong>{" "}et
               n&apos;a pas été déclenché.
             </>
           }

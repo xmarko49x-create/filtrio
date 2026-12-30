@@ -190,16 +190,16 @@ export const capcutFiche: FicheData = {
         </p>
         <ul className="list-disc pl-6 space-y-2">
           <li>
-            <strong className="text-slate-100">Testé</strong> — nous avons
+            <strong className="text-slate-100">Testé</strong>{" "}— nous avons
             réellement fait l&apos;action pendant la session.
           </li>
           <li>
-            <strong className="text-slate-100">Observé</strong> — la fonction
+            <strong className="text-slate-100">Observé</strong>{" "}— la fonction
             existe à l&apos;écran, mais nous ne l&apos;avons pas utilisée. Nous
             ne portons donc aucun jugement dessus.
           </li>
           <li>
-            <strong className="text-slate-100">Diamant violet</strong> — le
+            <strong className="text-slate-100">Diamant violet</strong>{" "}— le
             petit losange mauve que CapCut affiche sur une fonction ou une
             ressource. Il signifie « réservé à l&apos;abonnement Pro ».
           </li>
@@ -260,7 +260,7 @@ export const capcutFiche: FicheData = {
               La vidéo est entrée dans le logiciel. À gauche, la vignette dans
               le « chutier », la réserve où atterrissent les fichiers importés.
               En bas, la bande bleue est la{" "}
-              <strong className="text-slate-200">timeline</strong> : la ligne du
+              <strong className="text-slate-200">timeline</strong>{" "}: la ligne du
               temps sur laquelle on pose les plans dans l&apos;ordre, et
               l&apos;endroit où se fait tout le montage. À droite, la mise à
               l&apos;échelle affiche 100 % :{" "}
@@ -323,7 +323,7 @@ export const capcutFiche: FicheData = {
               Des habillages tout faits pour le texte : contours, ombres,
               néons, textures. Ça évite d&apos;avoir à régler soi-même la
               typographie pour obtenir un rendu qui accroche l&apos;œil.{" "}
-              <strong className="text-slate-200">Observé.</strong> La galerie
+              <strong className="text-slate-200">Observé.</strong>{" "}La galerie
               mélange des ressources avec diamant et d&apos;autres sans.
             </>
           }
@@ -337,7 +337,7 @@ export const capcutFiche: FicheData = {
               localisation, « Breaking news », fin de chapitre, appel à
               l&apos;action. Utile quand on veut le look d&apos;une vidéo pro
               sans savoir animer du texte.{" "}
-              <strong className="text-slate-200">Observé.</strong> Diamants
+              <strong className="text-slate-200">Observé.</strong>{" "}Diamants
               présents sur une partie des modèles.
             </>
           }
@@ -541,7 +541,7 @@ export const capcutFiche: FicheData = {
               japonais, coréen — et{" "}
               <strong className="text-slate-200">pas le français</strong>. La
               génération porte un diamant.{" "}
-              <strong className="text-slate-200">Observé.</strong> Si tu
+              <strong className="text-slate-200">Observé.</strong>{" "}Si tu
               t&apos;arrêtais à cet écran, tu conclurais à tort que CapCut ne
               transcrit pas le français. C&apos;est faux, et la capture
               suivante le montre.
@@ -622,7 +622,7 @@ export const capcutFiche: FicheData = {
               </strong>{" "}
               : le moteur a transformé les articles « une » et « un » en
               chiffres.{" "}
-              <strong className="text-slate-200">Testé.</strong> C&apos;est un
+              <strong className="text-slate-200">Testé.</strong>{" "}C&apos;est un
               exemple ponctuel que tu peux vérifier sur l&apos;image, pas un
               taux d&apos;erreur calculé.
             </>
@@ -638,7 +638,7 @@ export const capcutFiche: FicheData = {
                 « de des projets autour de la qualité de l&apos;air »
               </strong>
               . Le doublon « de des » n&apos;existe pas en français.{" "}
-              <strong className="text-slate-200">Testé.</strong> Là encore, un
+              <strong className="text-slate-200">Testé.</strong>{" "}Là encore, un
               exemple isolé et vérifiable, pas une mesure globale.
             </>
           }

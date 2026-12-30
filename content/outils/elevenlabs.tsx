@@ -1,6 +1,8 @@
 import Link from "next/link";
 import type { FicheData } from "@/components/fiche/FicheOutilLayout";
 import { SCORING_BY_SLUG } from "@/lib/scoring";
+import FigureTest from "@/components/FigureTest";
+import AudioTest from "@/components/AudioTest";
 
 export const elevenlabsFiche: FicheData = {
   slug: "elevenlabs",
@@ -16,6 +18,7 @@ export const elevenlabsFiche: FicheData = {
     origine: "USA",
     tempsLecture: 8,
     lastCheck: "06/11/2026",
+    contentUpdate: "30/12/2026",
   },
   verdict30s: [
     {
@@ -45,6 +48,203 @@ export const elevenlabsFiche: FicheData = {
       ),
     },
   ],
+  sectionApresVerdict: {
+    titre: "ElevenLabs : notre test du 30 décembre 2026 sur un texte français",
+    contenu: (
+      <>
+        <p>
+          Le 30 décembre 2026, nous avons fait lire à ElevenLabs un texte
+          français de 272 caractères, dans l&apos;outil Text to Speech. Le
+          texte a été écrit pour l&apos;occasion et concentre quatre
+          difficultés que les moteurs de synthèse vocale ratent souvent : des
+          montants en euros avec décimales, une date écrite en chiffres, un
+          rapport technique noté avec deux-points, et une phrase à homographes.
+        </p>
+        <p>
+          <strong className="text-slate-100">
+            Une précision qui compte avant tout le reste.
+          </strong>{" "}
+          La session a été faite depuis un compte affichant 47 448 crédits,
+          donc très au-delà du quota gratuit de 10 000 crédits par mois annoncé
+          sur la page tarifs d&apos;ElevenLabs. Ce test ne dit donc rien de ce
+          que permet le plan gratuit, et il n&apos;entre pas dans notre{" "}
+          <Link href="/banc-essai" className="text-cyan-400 hover:underline">
+            banc d&apos;essai comparatif
+          </Link>
+          , qui ne compare que des offres gratuites.
+        </p>
+        <p>Deux repères reviennent dans les légendes :</p>
+        <ul className="list-disc pl-6 space-y-2">
+          <li>
+            <strong className="text-slate-100">Testé</strong>{" "}— nous avons
+            réellement fait l&apos;action pendant la session.
+          </li>
+          <li>
+            <strong className="text-slate-100">Observé</strong>{" "}— la fonction
+            est visible à l&apos;écran, mais nous ne l&apos;avons pas utilisée.
+            Nous ne portons donc aucun jugement dessus.
+          </li>
+        </ul>
+
+        <h3 className="text-2xl font-bold text-slate-100 pt-10">Le texte soumis</h3>
+        <blockquote className="border-l-2 border-slate-700 pl-5 text-slate-300 italic">
+          CapCut affiche 23,99 € par mois et 199,99 € par an. Sur l&apos;App
+          Store, le relevé du 24/08/2026 indiquait 109,99 €. Même outil, 90 €
+          d&apos;écart. Un workflow de shorts, un export en 16:9, un
+          watermark : les mots sont anglais, les factures en euros. Les poules
+          du couvent couvent.
+        </blockquote>
+
+        <h3 className="text-2xl font-bold text-slate-100 pt-10">ElevenLabs déconseille lui-même la voix choisie</h3>
+        <p>
+          Premier constat, et il est contre-intuitif. Dès que le texte français
+          est collé, l&apos;interface détecte la langue et affiche{" "}
+          <em>« Use a French voice for best results »</em>, en proposant trois
+          voix françaises de sa bibliothèque : Bian, Hugo - Deep French
+          Storyteller et Clémence. La voix que nous avions sélectionnée,{" "}
+          <strong>Max - Elearning and Documentary</strong>, ne porte pas de
+          drapeau français.
+        </p>
+        <FigureTest
+          src="/tests/2026-12-30/elevenlabs-tts-avertissement-voix-francaise.png"
+          alt="Écran Text to Speech d'ElevenLabs avec le texte français collé et l'avertissement conseillant d'utiliser une voix française"
+          caption={
+            <>
+              <strong className="text-slate-100">Testé.</strong>{" "}Le texte collé
+              avant génération. À droite, l&apos;avertissement{" "}
+              <em>« Use a French voice for best results »</em> et les trois voix
+              françaises suggérées. Le réglage Language est resté sur{" "}
+              <em>« Auto (Recommended) »</em>, le modèle sur Eleven v4, et nous
+              n&apos;avons pas changé de voix.
+            </>
+          }
+        />
+        <p>
+          Nous avons généré malgré l&apos;avertissement, précisément pour
+          savoir ce qu&apos;il valait.
+        </p>
+
+        <h3 className="text-2xl font-bold text-slate-100 pt-10">Le résultat : quatre pièges sur quatre</h3>
+        <AudioTest
+          src="/tests/2026-12-30/elevenlabs-test-francais-max-v4.mp3"
+          titre="ElevenLabs, voix Max - Elearning and Documentary, modèle Eleven v4"
+          duree="23 s · MP3 44,1 kHz mono"
+          caption={
+            <>
+              <strong className="text-slate-100">Testé.</strong>{" "}Le fichier
+              exporté pendant la session, sans retouche ni montage. Les
+              jugements de prononciation ci-dessous reposent sur une écoute
+              humaine, la nôtre, et non sur une mesure automatique : l&apos;extrait est
+              publié pour que tu puisses juger par toi-même.
+            </>
+          }
+        />
+        <p>Sur les quatre difficultés plantées dans le texte :</p>
+        <ul className="list-disc pl-6 space-y-2">
+          <li>
+            <strong className="text-slate-100">
+              Les montants avec décimales
+            </strong>{" "}
+            sont lus en euros, décimales comprises, et non en anglais.
+          </li>
+          <li>
+            <strong className="text-slate-100">La date « 24/08/2026 »</strong>{" "}
+            est lue « 24 août ». Ni barres obliques prononcées, ni inversion à
+            l&apos;américaine.
+          </li>
+          <li>
+            <strong className="text-slate-100">Le rapport « 16:9 »</strong>{" "}est
+            lu « 16 pour 9 », qui est la lecture française normale d&apos;un
+            rapport. Surtout, le moteur évite le piège réel, qui était de
+            prendre les deux-points pour une heure et de dire « seize heures
+            neuf ».
+          </li>
+          <li>
+            <strong className="text-slate-100">
+              « Les poules du couvent couvent »
+            </strong>{" "}
+            : les deux occurrences sont prononcées différemment, le nom puis le
+            verbe. C&apos;est la difficulté qui fait tomber le plus de moteurs,
+            parce qu&apos;aucune règle d&apos;orthographe ne permet de trancher,
+            seulement le sens de la phrase.
+          </li>
+        </ul>
+        <p>
+          Autrement dit : une voix qu&apos;ElevenLabs signale lui-même comme
+          inadaptée au français a lu ce français sans faute repérable à
+          l&apos;oreille. L&apos;avertissement de l&apos;interface est prudent
+          plutôt que nécessaire.
+        </p>
+        <FigureTest
+          src="/tests/2026-12-30/elevenlabs-resultat-deux-versions.png"
+          alt="Résultat de la génération ElevenLabs : deux versions audio et une proposition de conversion en vidéo d'avatar"
+          caption={
+            <>
+              <strong className="text-slate-100">Testé.</strong>{" "}Une seule
+              demande produit deux versions, écoutables et téléchargeables
+              séparément. Le compteur indique 272 caractères sur une limite
+              affichée de 100 000 par génération.{" "}
+              <strong className="text-slate-100">Observé :</strong>{" "}le bandeau
+              du haut propose de transformer la voix en vidéo d&apos;avatar,
+              fonction que nous n&apos;avons pas déclenchée.
+            </>
+          }
+        />
+
+        <h3 className="text-2xl font-bold text-slate-100 pt-10">Les mesures</h3>
+        <ul className="list-disc pl-6 space-y-2">
+          <li>
+            272 caractères produisent{" "}
+            <strong className="text-slate-100">23,07 secondes</strong>{" "}de
+            parole, soit environ 700 caractères pour une minute de français.
+          </li>
+          <li>
+            Export en MP3, 44,1 kHz,{" "}
+            <strong className="text-slate-100">mono</strong>, 128 kbps
+            annoncés. La stéréo et les débits supérieurs relèvent des paliers
+            hauts, d&apos;après la page tarifs.
+          </li>
+          <li>
+            Une demande a renvoyé{" "}
+            <strong className="text-slate-100">deux versions</strong>, sans que
+            nous l&apos;ayons demandé.
+          </li>
+          <li>
+            Réglages au moment du test : modèle Eleven v4, Stability 50,
+            Similarity 75, Language sur Auto.
+          </li>
+        </ul>
+        <p>
+          Nous ne publions pas le coût en crédits de cette génération : le
+          compteur était masqué par l&apos;indicateur de chargement sur nos
+          captures, et nous ne donnons pas un chiffre que nous n&apos;avons pas
+          lu.
+        </p>
+
+        <h3 className="text-2xl font-bold text-slate-100 pt-10">Ce que nous n&apos;avons pas testé</h3>
+        <p>
+          Cette session portait sur la synthèse vocale française, et sur elle
+          seule. Le clonage vocal, le doublage multilingue, l&apos;API, le
+          Studio, les effets sonores, la musique et la transformation en vidéo
+          d&apos;avatar sont visibles dans l&apos;interface mais n&apos;ont pas
+          été manipulés. Tout ce que la fiche en dit relève de la
+          documentation officielle, pas de notre expérience.
+        </p>
+        <FigureTest
+          src="/tests/2026-12-30/elevenlabs-bibliotheque-voix-francaises.png"
+          alt="Bibliothèque de voix d'ElevenLabs affichant plusieurs voix françaises en tendance"
+          caption={
+            <>
+              <strong className="text-slate-100">Observé.</strong>{" "}La
+              bibliothèque met en avant plusieurs voix françaises, dont Paul K,
+              Romain, Aurore et Gustave. Nous n&apos;en avons essayé aucune : le
+              test a été mené avec la voix déjà sélectionnée, volontairement.
+            </>
+          }
+        />
+      </>
+    ),
+  },
   porQui: [
     "Tu fais des voix off pour vidéos YouTube, TikTok, formations",
     "Tu veux cloner ta propre voix pour gagner du temps",

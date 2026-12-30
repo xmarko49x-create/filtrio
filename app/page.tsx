@@ -109,15 +109,15 @@ const HOME_FAQ: { question: string; answer: React.ReactNode }[] = [
     question: "Vous testez vraiment les outils ?",
     answer: (
       <>
-        Oui, pour une partie d&apos;entre eux. Cinq outils ont déjà été
-        manipulés selon un protocole public, sur le même fichier vidéo et avec
-        les réglages par défaut : OpusClip, Submagic, CapCut, GPT-Video et
-        Klap. Les résultats
-        et les captures sont sur notre banc d&apos;essai. Pour les autres
+        Oui, pour une partie d&apos;entre eux. Six outils ont déjà été
+        manipulés selon un protocole public. Cinq sur le même fichier vidéo et
+        avec les réglages par défaut : OpusClip, Submagic, CapCut, GPT-Video et
+        Klap. Le sixième, ElevenLabs, sur un texte français, puisqu&apos;il
+        fabrique une voix et non des clips. Les résultats, les captures et
+        l&apos;extrait audio sont sur notre banc d&apos;essai. Pour les autres
         outils, l&apos;évaluation repose encore sur l&apos;analyse documentaire
-        et la prise en main des plans gratuits, et l&apos;extension du
-        protocole aux autres catégories est en cours. Tout est détaillé sur la
-        page Méthode.
+        et la prise en main des plans gratuits. Tout est détaillé sur la page
+        Méthode.
       </>
     ),
   },
@@ -574,7 +574,7 @@ export default function HomePage() {
             href="/comparatifs/outils-shorts-tiktok-2026"
             className="text-emerald-400 hover:text-emerald-300 font-medium"
           >
-            Le grand comparatif : 7 outils Shorts sur 12 critères →
+            Le grand comparatif : 8 outils Shorts sur 12 critères →
           </Link>
           <Link
             href="/comparatifs"

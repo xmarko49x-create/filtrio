@@ -234,8 +234,10 @@ export default function BancEssaiPage() {
           Les résultats.
         </h2>
         <p className="text-slate-400 mb-8">
-          Cinq outils manipulés à ce jour. Le tableau s&apos;allongera à
-          chaque nouveau test, à cette même adresse.
+          Cinq outils ont reçu le même fichier vidéo. Un sixième, ElevenLabs,
+          a été testé sur un autre protocole et figure plus bas sur cette page.
+          Le tableau s&apos;allongera à chaque nouveau test de clips, à cette
+          même adresse.
         </p>
 
         <div className="overflow-x-auto -mx-6 px-6">

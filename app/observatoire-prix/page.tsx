@@ -154,7 +154,8 @@ export default function ObservatoirePrixPage() {
                 contentUrl: "https://www.filtrio.fr/observatoire-prix.csv",
               },
             ],
-            dateModified: "2026-07-10",
+            // Édition en cours de l'Observatoire (panel figé au 06/11/2026).
+            dateModified: "2026-11-06",
             inLanguage: "fr",
             isAccessibleForFree: true,
             license:

@@ -51,7 +51,7 @@ export default function TikTokShortsPage() {
               href="/comparatifs/outils-shorts-tiktok-2026"
               className="text-amber-400 hover:underline font-semibold"
             >
-              comparatif de 7 outils IA pour Shorts et TikTok
+              comparatif de 8 outils IA pour Shorts et TikTok
             </Link>
             .
           </p>
@@ -75,7 +75,9 @@ export default function TikTokShortsPage() {
           "canva",
           "opusclip",
           "runway",
+          "klap",
           "kapwing",
+          "gpt-video",
           "veed",
         ]}
         comparatifsPertinents={[

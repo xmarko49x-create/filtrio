@@ -8,6 +8,7 @@ import { getBreadcrumbSchema } from "@/lib/schema";
 import { AuthorByline } from "@/components/AuthorByline";
 import { AuthorBio } from "@/components/AuthorBio";
 import VideoTest from "@/components/VideoTest";
+import AudioTest from "@/components/AudioTest";
 
 const LAST_UPDATED = "31/12/2026";
 
@@ -23,9 +24,22 @@ const AUTRES_TESTS = [
     nom: "ElevenLabs",
     date: "30/12/2026",
     resume:
-      "Un texte français de 272 caractères, bourré de pièges de prononciation, lu par la voix déjà sélectionnée. Les montants en euros, la date en chiffres, le rapport 16:9 et une phrase à homographes passent sans faute, alors que l'interface déconseillait elle-même cette voix pour du français. L'extrait audio est publié sur la fiche.",
+      "Un texte français de 272 caractères, bourré de pièges de prononciation, lu par la voix déjà sélectionnée. Les montants en euros, la date en chiffres, le rapport 16:9 et une phrase à homographes passent sans faute, alors que l'interface déconseillait elle-même cette voix pour du français. Écoute toi-même.",
     protocole:
       "Synthèse vocale, pas montage vidéo : la source est un texte et non la vidéo commune. Session menée depuis un compte payant, ce que la fiche indique. Ce test ne mesure donc pas ce que livre le plan gratuit.",
+    audio: {
+      src: "/tests/2026-12-30/elevenlabs-test-francais-max-v4.mp3",
+      titre: "Le texte français lu par ElevenLabs",
+      duree: "23 s · MP3 44,1 kHz mono",
+      legende: (
+        <>
+          <strong className="text-slate-100">Testé.</strong> Le fichier exporté
+          pendant la session, sans retouche. Écoute les montants en euros, la
+          date « 24/08/2026 », le format « 16:9 » et la dernière phrase : « les
+          poules du couvent couvent ».
+        </>
+      ),
+    },
   },
 ];
 
@@ -453,30 +467,44 @@ export default function BancEssaiPage() {
           {AUTRES_TESTS.map((t) => (
             <div
               key={t.slug}
-              className="bg-slate-900 border border-slate-800 rounded-xl p-6"
+              className="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden"
             >
-              <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 mb-3">
+              <div className="p-6 md:p-8">
+                <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 mb-4">
+                  <h3 className="text-2xl font-bold text-slate-100">
+                    {t.nom}
+                  </h3>
+                  <span className="text-xs font-semibold text-emerald-300 bg-emerald-500/10 border border-emerald-500/30 px-3 py-1 rounded-full whitespace-nowrap">
+                    Testé par Filtrio le {t.date}
+                  </span>
+                </div>
+                <p className="text-lg text-slate-300 leading-relaxed mb-6">
+                  {t.resume}
+                </p>
+
+                {/* La preuve est écoutable ici même : obliger le visiteur à
+                    ouvrir la fiche pour entendre le résultat, c'est perdre la
+                    moitié des gens en chemin. */}
+                {t.audio && (
+                  <AudioTest
+                    src={t.audio.src}
+                    titre={t.audio.titre}
+                    duree={t.audio.duree}
+                    caption={t.audio.legende}
+                  />
+                )}
+
+                <p className="text-sm text-slate-400 leading-relaxed mb-6">
+                  <strong className="text-slate-300">Protocole :</strong>{" "}
+                  {t.protocole}
+                </p>
                 <Link
-                  href={`/outils/${t.slug}`}
-                  className="text-lg font-bold text-slate-100 hover:text-emerald-400 transition"
+                  href={`/outils/${t.slug}#test`}
+                  className="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-semibold px-6 py-3.5 rounded-xl transition"
                 >
-                  {t.nom}
+                  Lire le test complet de {t.nom} →
                 </Link>
-                <span className="text-sm text-slate-500">
-                  Testé le {t.date}
-                </span>
               </div>
-              <p className="text-slate-300 leading-relaxed mb-3">{t.resume}</p>
-              <p className="text-sm text-slate-400 leading-relaxed mb-4">
-                <strong className="text-slate-300">Protocole :</strong>{" "}
-                {t.protocole}
-              </p>
-              <Link
-                href={`/outils/${t.slug}#test`}
-                className="text-sm font-semibold text-emerald-400 hover:underline"
-              >
-                Lire le test complet →
-              </Link>
             </div>
           ))}
         </div>

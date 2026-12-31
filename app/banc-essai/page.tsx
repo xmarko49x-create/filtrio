@@ -4,7 +4,11 @@ import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import Newsletter from "@/components/Newsletter";
 import { JsonLd } from "@/components/JsonLd";
-import { getBreadcrumbSchema } from "@/lib/schema";
+import {
+  getBreadcrumbSchema,
+  getVideoObjectSchema,
+  getAudioObjectSchema,
+} from "@/lib/schema";
 import { AuthorByline } from "@/components/AuthorByline";
 import { AuthorBio } from "@/components/AuthorBio";
 import VideoTest from "@/components/VideoTest";
@@ -117,6 +121,40 @@ const RESULTATS = [
 ];
 
 export default function BancEssaiPage() {
+  // Les fichiers produits pendant les tests, déclarés pour que Google sache
+  // qu'il s'agit de médias et puisse afficher une vignette dans ses résultats.
+  const medias = [
+    getVideoObjectSchema({
+      nom: "Clip vertical produit par GPT-Video à partir d'une interview française",
+      description:
+        "Résultat livré par GPT-Video sans paiement, le 10 novembre 2026 : clip vertical sous-titré en français, sans filigrane, découpé dans une interview de 1 min 17 publiée sous licence CC BY.",
+      cheminFichier: "/tests/2026-11-10/gpt-video-export-1080x1920.mp4",
+      cheminVignette: "/tests/2026-11-10/gpt-video-export-1080x1920-poster.jpg",
+      produitLe: "2026-11-10",
+      dureeSecondes: 10,
+      pageUrl: "/banc-essai",
+    }),
+    getVideoObjectSchema({
+      nom: "Clip vertical produit par OpusClip à partir d'une interview française",
+      description:
+        "Résultat livré par OpusClip sur son plan gratuit, le 21 août 2026 : clip vertical sous-titré en français, filigrane de l'outil incrusté, découpé dans une interview de 1 min 17 publiée sous licence CC BY.",
+      cheminFichier: "/tests/2026-08-21/opusclip-export-720x1280.mp4",
+      cheminVignette: "/tests/2026-08-21/opusclip-export-720x1280-poster.jpg",
+      produitLe: "2026-08-21",
+      dureeSecondes: 70,
+      pageUrl: "/banc-essai",
+    }),
+    getAudioObjectSchema({
+      nom: "Texte français lu par ElevenLabs",
+      description:
+        "Extrait produit par ElevenLabs le 30 décembre 2026 : 272 caractères de français contenant des montants en euros, une date en chiffres, un rapport 16:9 et une phrase à homographes, lus sans erreur repérable.",
+      cheminFichier: "/tests/2026-12-30/elevenlabs-test-francais-max-v4.mp3",
+      produitLe: "2026-12-30",
+      dureeSecondes: 23,
+      pageUrl: "/banc-essai",
+    }),
+  ];
+
   const breadcrumb = getBreadcrumbSchema([
     { name: "Accueil", url: "/" },
     { name: "Banc d'essai" },
@@ -124,7 +162,7 @@ export default function BancEssaiPage() {
 
   return (
     <>
-      <JsonLd data={[breadcrumb]} />
+      <JsonLd data={[breadcrumb, ...medias]} />
       <Nav />
 
       {/* HERO */}
@@ -421,36 +459,6 @@ export default function BancEssaiPage() {
         </div>
       </section>
 
-      {/* SOURCE */}
-      <section className="border-y border-slate-800 bg-slate-900/40">
-        <div className="max-w-4xl mx-auto px-6 py-14">
-          <h2 className="text-2xl font-bold mb-4 tracking-tight">
-            La vidéo source, librement téléchargeable.
-          </h2>
-          <p className="text-slate-300 leading-relaxed mb-4">
-            Le test n&apos;a d&apos;intérêt que si tu peux le refaire. La source
-            est publiée sous licence Creative Commons Attribution, donc
-            téléchargeable et réutilisable par n&apos;importe qui :
-          </p>
-          <div className="bg-slate-900 border border-slate-800 rounded-xl p-6">
-            <a
-              href="https://tubedu.org/videos/watch/9aba92da-0f91-44cf-9904-31a66a722413"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-emerald-400 hover:underline font-semibold"
-            >
-              « Sciences ensemble », interview de Laure Turcati →
-            </a>
-            <p className="text-sm text-slate-400 leading-relaxed mt-3 mb-0">
-              MOOC Science Ouverte (Alliance Sorbonne Université), 3 mars 2022,
-              publiée sur TubEdu sous licence CC BY 4.0. Entretien de 1 min 17
-              en français, plan fixe, 720p. Sous-titres français rédigés à la
-              main disponibles sur la page source.
-            </p>
-          </div>
-        </div>
-      </section>
-
       {/* TESTS HORS PROTOCOLE COMMUN */}
       <section className="max-w-4xl mx-auto px-6 py-16">
         <h2 className="text-3xl font-bold mb-3 tracking-tight">
@@ -507,6 +515,36 @@ export default function BancEssaiPage() {
               </div>
             </div>
           ))}
+        </div>
+      </section>
+
+      {/* SOURCE */}
+      <section className="border-y border-slate-800 bg-slate-900/40">
+        <div className="max-w-4xl mx-auto px-6 py-14">
+          <h2 className="text-2xl font-bold mb-4 tracking-tight">
+            La vidéo source, librement téléchargeable.
+          </h2>
+          <p className="text-slate-300 leading-relaxed mb-4">
+            Le test n&apos;a d&apos;intérêt que si tu peux le refaire. La source
+            est publiée sous licence Creative Commons Attribution, donc
+            téléchargeable et réutilisable par n&apos;importe qui :
+          </p>
+          <div className="bg-slate-900 border border-slate-800 rounded-xl p-6">
+            <a
+              href="https://tubedu.org/videos/watch/9aba92da-0f91-44cf-9904-31a66a722413"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-emerald-400 hover:underline font-semibold"
+            >
+              « Sciences ensemble », interview de Laure Turcati →
+            </a>
+            <p className="text-sm text-slate-400 leading-relaxed mt-3 mb-0">
+              MOOC Science Ouverte (Alliance Sorbonne Université), 3 mars 2022,
+              publiée sur TubEdu sous licence CC BY 4.0. Entretien de 1 min 17
+              en français, plan fixe, 720p. Sous-titres français rédigés à la
+              main disponibles sur la page source.
+            </p>
+          </div>
         </div>
       </section>
 

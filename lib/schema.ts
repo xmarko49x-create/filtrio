@@ -201,3 +201,69 @@ function buildOfferFromPriceFrom(
     priceCurrency,
   };
 }
+
+/**
+ * Média produit pendant un test et publié sur le site.
+ *
+ * Google peut afficher une vignette vidéo dans les résultats quand un
+ * VideoObject est correctement déclaré, ce qui change le taux de clic. Sans
+ * ce balisage, un fichier publié reste invisible pour le moteur : il voit une
+ * balise <video>, pas une vidéo qu'il sait décrire.
+ *
+ * `duree` s'écrit en secondes ; la conversion en durée ISO 8601 est faite ici.
+ */
+function dureeIso(secondes: number): string {
+  const m = Math.floor(secondes / 60);
+  const s = Math.round(secondes % 60);
+  return m > 0 ? `PT${m}M${s}S` : `PT${s}S`;
+}
+
+export function getVideoObjectSchema(params: {
+  nom: string;
+  description: string;
+  cheminFichier: string;
+  cheminVignette: string;
+  /** Date de production du fichier, au format ISO (AAAA-MM-JJ). */
+  produitLe: string;
+  dureeSecondes: number;
+  pageUrl: string;
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    name: params.nom,
+    description: params.description,
+    thumbnailUrl: [`${SITE_URL}${params.cheminVignette}`],
+    contentUrl: `${SITE_URL}${params.cheminFichier}`,
+    uploadDate: params.produitLe,
+    duration: dureeIso(params.dureeSecondes),
+    encodingFormat: "video/mp4",
+    isFamilyFriendly: true,
+    inLanguage: "fr",
+    publisher: { "@id": `${SITE_URL}/#organization` },
+    mainEntityOfPage: `${SITE_URL}${params.pageUrl}`,
+  };
+}
+
+export function getAudioObjectSchema(params: {
+  nom: string;
+  description: string;
+  cheminFichier: string;
+  produitLe: string;
+  dureeSecondes: number;
+  pageUrl: string;
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "AudioObject",
+    name: params.nom,
+    description: params.description,
+    contentUrl: `${SITE_URL}${params.cheminFichier}`,
+    uploadDate: params.produitLe,
+    duration: dureeIso(params.dureeSecondes),
+    encodingFormat: "audio/mpeg",
+    inLanguage: "fr",
+    publisher: { "@id": `${SITE_URL}/#organization` },
+    mainEntityOfPage: `${SITE_URL}${params.pageUrl}`,
+  };
+}

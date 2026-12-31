@@ -7,8 +7,9 @@ import { JsonLd } from "@/components/JsonLd";
 import { getBreadcrumbSchema } from "@/lib/schema";
 import { AuthorByline } from "@/components/AuthorByline";
 import { AuthorBio } from "@/components/AuthorBio";
+import VideoTest from "@/components/VideoTest";
 
-const LAST_UPDATED = "30/12/2026";
+const LAST_UPDATED = "31/12/2026";
 
 /**
  * Tests de première main qui n'entrent PAS dans le tableau comparatif,
@@ -339,6 +340,70 @@ export default function BancEssaiPage() {
               sans cette fonction.
             </li>
           </ul>
+        </div>
+      </section>
+
+      {/* LES DEUX FICHIERS LIVRÉS */}
+      <section
+        id="fichiers-livres"
+        className="max-w-5xl mx-auto px-6 py-16 scroll-mt-24"
+      >
+        <h2 className="text-3xl font-bold mb-3 tracking-tight">
+          Les deux fichiers obtenus sans payer.
+        </h2>
+        <p className="text-slate-400 leading-relaxed mb-8 max-w-3xl">
+          Plutôt que de te demander de nous croire, voici ce que les deux
+          outils ont réellement produit. Même vidéo de départ, aucune retouche
+          de notre part, aucun montage : ce sont les fichiers tels qu&apos;ils
+          sont sortis de chaque outil, le jour du test.
+        </p>
+        <div className="grid md:grid-cols-2 gap-6">
+          <VideoTest
+            src="/tests/2026-11-10/gpt-video-export-1080x1920.mp4"
+            poster="/tests/2026-11-10/gpt-video-export-1080x1920-poster.jpg"
+            titre="GPT-Video, le 10 novembre 2026"
+            meta="1080 × 1920 · 10 s"
+            caption={
+              <>
+                <strong className="text-slate-100">Testé.</strong> Clip vertical
+                sous-titré en français, mots-clés surlignés, bandeau de titre
+                ajouté par l&apos;outil.{" "}
+                <strong className="text-slate-100">
+                  Aucun filigrane, aucun logo.
+                </strong>{" "}
+                Obtenu dans le cadre d&apos;un essai limité, sans paiement.
+              </>
+            }
+          />
+          <VideoTest
+            src="/tests/2026-08-21/opusclip-export-720x1280.mp4"
+            poster="/tests/2026-08-21/opusclip-export-720x1280-poster.jpg"
+            titre="OpusClip, le 21 août 2026"
+            meta="720 × 1280 · 1 min 10"
+            caption={
+              <>
+                <strong className="text-slate-100">Testé.</strong> Clip vertical
+                sous-titré en français, obtenu sur le plan gratuit et sans
+                paiement.{" "}
+                <strong className="text-slate-100">
+                  Le filigrane de l&apos;outil est incrusté dans l&apos;image
+                </strong>
+                , c&apos;est la contrepartie de la gratuité.
+              </>
+            }
+          />
+        </div>
+        <div className="mt-8 bg-slate-900 border border-slate-800 rounded-xl p-6">
+          <p className="text-slate-300 leading-relaxed mb-0">
+            <strong className="text-slate-100">
+              Pour Submagic, CapCut et Klap, il n&apos;y a rien à montrer ici.
+            </strong>{" "}
+            Ce n&apos;est pas un oubli de notre part. Les trois ont bien
+            fabriqué un résultat visible à l&apos;écran, mais ont demandé un
+            abonnement au moment de le récupérer. Nous n&apos;avons donc aucun
+            fichier à publier, et c&apos;est exactement ce que mesure la
+            colonne « Export sans payer » du tableau ci-dessus.
+          </p>
         </div>
       </section>
 

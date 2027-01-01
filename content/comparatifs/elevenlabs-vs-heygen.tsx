@@ -11,6 +11,7 @@ export const elevenlabsVsHeygen: ComparatifData = {
       "La réponse tient en une question : as-tu besoin d'un visage à l'écran ? Si non, ElevenLabs. Si oui, HeyGen. Prix, qualité du français, limites des plans gratuits et cas où les deux se combinent : voici de quoi trancher en deux minutes.",
     tempsLecture: 6,
     lastCheck: "06/11/2026",
+    contentUpdate: "01/01/2027",
   },
   verdictRapide: {
     headline:
@@ -33,6 +34,118 @@ export const elevenlabsVsHeygen: ComparatifData = {
         plus bas dans la FAQ.
       </>,
     ],
+  },
+  testReel: {
+    intro: (
+      <>
+        <p>
+          Les deux outils ont reçu le même texte français de 272 caractères,
+          écrit pour concentrer les difficultés que les moteurs de synthèse
+          ratent souvent : des montants en euros avec décimales, une date en
+          chiffres, un rapport technique noté avec deux-points, et une phrase à
+          homographes. ElevenLabs l&apos;a lu le 30 décembre 2026, HeyGen le
+          1er janvier 2027.
+        </p>
+        <p>
+          Une réserve à connaître avant de lire le tableau : la session
+          ElevenLabs a été menée depuis un compte payant, celle de HeyGen
+          depuis un compte gratuit. D&apos;après leurs pages tarifaires
+          respectives, le moteur de synthèse ne change pas selon le palier ;
+          ce sont les quotas, le filigrane et la définition d&apos;export qui
+          changent. Les deux extraits sont publiés sur les fiches, tu peux
+          juger par toi-même.
+        </p>
+      </>
+    ),
+    lignes: [
+      {
+        critere: "Montants en euros avec décimales",
+        a: "Lus correctement",
+        b: "Lus correctement",
+        gagnant: "egalite",
+      },
+      {
+        critere: "Date écrite « 24/08/2026 »",
+        a: "« 24 août »",
+        b: "« 24 août »",
+        gagnant: "egalite",
+      },
+      {
+        critere: "Rapport « 16:9 »",
+        a: "Lu comme un rapport",
+        b: "Lu comme un rapport",
+        gagnant: "egalite",
+      },
+      {
+        critere: "Homographes : « les poules du couvent couvent »",
+        a: "Les deux mots distingués",
+        b: "Les deux mots prononcés à l'identique",
+        gagnant: "A",
+      },
+      {
+        critere: "Traitement de la langue détectée",
+        a: "Avertit et laisse décider : « Use a French voice for best results »",
+        b: "Détecte et règle seul, sans le signaler autrement qu'un discret « Detected »",
+        gagnant: "egalite",
+      },
+      {
+        critere: "Accents francophones proposés",
+        a: "Non visibles sur l'écran de synthèse",
+        b: "France, Belgique, Canada, Suisse",
+        gagnant: "B",
+      },
+      {
+        critere: "Ce que rend le plan gratuit",
+        a: "Non mesuré : session menée depuis un compte payant",
+        b: "3 vidéos par mois, filigrane imposé, export limité à 720p",
+        gagnant: "egalite",
+      },
+      {
+        critere: "Durée produite pour 272 caractères",
+        a: "23 s d'audio",
+        b: "23 s de vidéo, générée en environ 1 minute",
+        gagnant: "egalite",
+      },
+    ],
+    verdict: (
+      <>
+        <p>
+          Sur la lecture du français, les deux tiennent la route et se
+          départagent sur un seul point : la phrase à homographes. ElevenLabs
+          distingue le nom du verbe, HeyGen prononce les deux de la même façon.
+          C&apos;est la difficulté qui demande de comprendre le sens plutôt que
+          d&apos;appliquer une règle, et c&apos;est la seule que nous ayons
+          mesurée où l&apos;un des deux échoue.
+        </p>
+        <p>
+          Cela ne fait pas de HeyGen un mauvais outil, et ne change pas le
+          choix : si tu as besoin d&apos;un visage à l&apos;écran, ElevenLabs
+          ne sait pas le faire. Mais si ton texte est long et soigné, sache que
+          tu relirez davantage chez HeyGen.
+        </p>
+        <p>
+          Les deux fichiers produits sont écoutables et visibles sur les fiches{" "}
+          <Link
+            href="/outils/elevenlabs#test"
+            className="text-teal-400 hover:underline"
+          >
+            ElevenLabs
+          </Link>{" "}
+          et{" "}
+          <Link
+            href="/outils/heygen#test"
+            className="text-cyan-400 hover:underline"
+          >
+            HeyGen
+          </Link>
+          , ainsi que sur notre{" "}
+          <Link href="/banc-essai" className="text-emerald-400 hover:underline">
+            banc d&apos;essai
+          </Link>
+          .
+        </p>
+      </>
+    ),
   },
   criteres: [
     {

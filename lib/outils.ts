@@ -235,6 +235,7 @@ export const OUTILS: Outil[] = [
     freeTier: "Plan gratuit disponible",
     affiliateLink: "#aff-heygen",
     ficheAvailable: true,
+    testeLe: "01/01/2027",
   },
   {
     slug: "capcut",

@@ -1,6 +1,8 @@
 import Link from "next/link";
 import type { FicheData } from "@/components/fiche/FicheOutilLayout";
 import { SCORING_BY_SLUG } from "@/lib/scoring";
+import FigureTest from "@/components/FigureTest";
+import VideoTest from "@/components/VideoTest";
 
 export const heygenFiche: FicheData = {
   slug: "heygen",
@@ -16,6 +18,7 @@ export const heygenFiche: FicheData = {
     origine: "USA",
     tempsLecture: 8,
     lastCheck: "06/11/2026",
+    contentUpdate: "01/01/2027",
   },
   verdict30s: [
     {
@@ -44,6 +47,201 @@ export const heygenFiche: FicheData = {
       ),
     },
   ],
+  sectionApresVerdict: {
+    titre: "HeyGen : notre test du 1er janvier 2027 sur un texte français",
+    contenu: (
+      <>
+        <p>
+          Le 1er janvier 2027, nous avons créé un compte gratuit, sans carte
+          bancaire, et fait lire à un avatar le même texte français de 272
+          caractères que celui soumis à{" "}
+          <Link
+            href="/outils/elevenlabs#test"
+            className="text-cyan-400 hover:underline"
+          >
+            ElevenLabs
+          </Link>{" "}
+          deux jours plus tôt. Mêmes pièges, même longueur : des montants en
+          euros avec décimales, une date écrite en chiffres, un rapport
+          technique noté avec deux-points, et une phrase à homographes.
+        </p>
+        <p>Deux repères reviennent dans les légendes :</p>
+        <ul className="list-disc pl-6 space-y-2">
+          <li>
+            <strong className="text-slate-100">Testé</strong>{" "}— nous avons
+            réellement fait l&apos;action pendant la session.
+          </li>
+          <li>
+            <strong className="text-slate-100">Observé</strong>{" "}— la fonction
+            est visible à l&apos;écran, mais nous ne l&apos;avons pas utilisée.
+          </li>
+        </ul>
+
+        <h3 className="text-2xl font-bold text-slate-100 pt-10">
+          Ce que donne le plan gratuit
+        </h3>
+        <p>
+          L&apos;écran d&apos;inscription annonce trois vidéos par mois, d&apos;une
+          minute maximum chacune, avec filigrane, et plus de 30 langues. La
+          création d&apos;un avatar à son image est proposée dès
+          l&apos;inscription, mais elle est facultative : une croix permet de
+          passer l&apos;étape, et la bibliothèque de présentateurs est
+          accessible sans fournir la moindre photo.
+        </p>
+        <FigureTest
+          src="/tests/2027-01-01/heygen-presentateurs-publics.png"
+          alt="Bibliothèque de présentateurs publics de HeyGen, accessible sur le plan gratuit"
+          caption={
+            <>
+              <strong className="text-slate-100">Testé.</strong>{" "}L&apos;onglet
+              « Public Avatars » donne accès aux présentateurs prêts à
+              l&apos;emploi sans créer d&apos;avatar personnel. Nous avons pris
+              le premier venu, sans chercher le plus convaincant.
+            </>
+          }
+        />
+        <FigureTest
+          src="/tests/2027-01-01/heygen-limites-plan-gratuit.png"
+          alt="Fenêtre de génération de HeyGen listant les fonctions réservées aux plans payants"
+          caption={
+            <>
+              <strong className="text-slate-100">Testé.</strong>{" "}La fenêtre de
+              génération liste ce que le gratuit n&apos;a pas : retrait du
+              filigrane, export en 1080p, export WebM, clonage vocal,
+              traitement prioritaire. Le mode rapide consomme le double de
+              crédits et n&apos;est pas inclus.
+            </>
+          }
+        />
+
+        <h3 className="text-2xl font-bold text-slate-100 pt-10">
+          HeyGen détecte le français tout seul, et ne dit rien
+        </h3>
+        <p>
+          C&apos;est la différence la plus nette avec ElevenLabs, et elle porte
+          sur la méthode plutôt que sur la qualité. Dès le script collé, le
+          panneau de voix affiche <strong>« Language : French »</strong>{" "}avec
+          la mention <em>« Detected »</em>. HeyGen a reconnu la langue et a
+          réglé le moteur en conséquence, sans rien demander ni signaler.
+        </p>
+        <p>
+          Deux jours plus tôt, sur le même texte, ElevenLabs affichait au
+          contraire un avertissement,{" "}
+          <em>« Use a French voice for best results »</em>, et laissait le
+          réglage sur « Auto ». L&apos;un prévient et laisse décider,
+          l&apos;autre décide seul et se tait.
+        </p>
+        <FigureTest
+          src="/tests/2027-01-01/heygen-voix-francais-detecte.png"
+          alt="Panneau de voix de HeyGen affichant Language French avec la mention Detected"
+          caption={
+            <>
+              <strong className="text-slate-100">Testé.</strong>{" "}La langue est
+              passée sur French automatiquement, avec la mention « Detected ».
+              Nous n&apos;avons touché à aucun réglage avant de générer.
+            </>
+          }
+        />
+        <FigureTest
+          src="/tests/2027-01-01/heygen-accents-francophones.png"
+          alt="Liste des accents francophones proposés par HeyGen : France, Belgique, Canada, Suisse"
+          caption={
+            <>
+              <strong className="text-slate-100">Observé.</strong>{" "}Quatre
+              accents francophones sont proposés en plus de l&apos;accent
+              d&apos;origine de l&apos;avatar : France, Belgique, Canada,
+              Suisse. Aucun n&apos;affichait de cadenas. Nous avons laissé
+              « Original accent », c&apos;est-à-dire le réglage par défaut, et
+              nous n&apos;avons donc essayé aucun des quatre.
+            </>
+          }
+        />
+
+        <h3 className="text-2xl font-bold text-slate-100 pt-10">
+          Le résultat : trois pièges sur quatre
+        </h3>
+        <VideoTest
+          src="/tests/2027-01-01/heygen-export-720x1280.mp4"
+          poster="/tests/2027-01-01/heygen-export-720x1280-poster.jpg"
+          titre="HeyGen, présentateur public, accent d'origine, plan gratuit"
+          meta="720 × 1280 · 23 s · 15,4 Mo"
+          caption={
+            <>
+              <strong className="text-slate-100">Testé.</strong>{" "}Le fichier
+              téléchargé depuis le plan gratuit, sans retouche. Le filigrane
+              HeyGen est incrusté en bas de l&apos;image. Les jugements de
+              prononciation ci-dessous reposent sur une écoute humaine, la
+              nôtre : la vidéo est publiée pour que tu puisses juger
+              toi-même.
+            </>
+          }
+        />
+        <ul className="list-disc pl-6 space-y-2">
+          <li>
+            <strong className="text-slate-100">
+              Les montants avec décimales
+            </strong>{" "}
+            sont lus correctement, en euros.
+          </li>
+          <li>
+            <strong className="text-slate-100">La date « 24/08/2026 »</strong>{" "}
+            est lue « 24 août ». Pas de barres obliques prononcées.
+          </li>
+          <li>
+            <strong className="text-slate-100">Le rapport « 16:9 »</strong>{" "}est
+            lu comme un rapport, et non comme une heure.
+          </li>
+          <li>
+            <strong className="text-slate-100">
+              « Les poules du couvent couvent » : échec.
+            </strong>{" "}
+            Les deux occurrences sont prononcées de la même façon, alors
+            qu&apos;il fallait distinguer le nom du verbe. Sur le même texte,
+            ElevenLabs avait réussi ce passage.
+          </li>
+        </ul>
+        <p>
+          Les mots anglais du texte, « workflow », « shorts » et
+          « watermark », passent avec un accent perceptible. Ils restent
+          compréhensibles, mais s&apos;entendent comme des corps étrangers dans
+          la phrase française, ce qui tient au réglage par défaut :
+          l&apos;avatar conserve son accent d&apos;origine.
+        </p>
+
+        <h3 className="text-2xl font-bold text-slate-100 pt-10">Les mesures</h3>
+        <ul className="list-disc pl-6 space-y-2">
+          <li>
+            272 caractères produisent une vidéo de{" "}
+            <strong className="text-slate-100">23 secondes</strong>, la même
+            durée que l&apos;extrait audio d&apos;ElevenLabs sur le même texte.
+          </li>
+          <li>
+            Génération en{" "}
+            <strong className="text-slate-100">environ 1 minute</strong>, mode
+            rapide désactivé.
+          </li>
+          <li>
+            Export en 720 × 1280, H.264 et AAC, 15,4 Mo. Le 1080p est réservé
+            aux plans payants.
+          </li>
+          <li>
+            Une vidéo consommée sur les trois du mois.
+          </li>
+        </ul>
+
+        <h3 className="text-2xl font-bold text-slate-100 pt-10">
+          Ce que nous n&apos;avons pas testé
+        </h3>
+        <p>
+          Le clonage de visage, le doublage d&apos;une vidéo existante, les
+          quatre accents francophones, le mode rapide, l&apos;API et les
+          modèles avancés sont visibles dans l&apos;interface mais n&apos;ont
+          pas été manipulés. Tout ce que cette fiche en dit provient de la
+          documentation officielle, pas de notre expérience.
+        </p>
+      </>
+    ),
+  },
   porQui: [
     "Tu veux produire du contenu vidéo avec un visage sans filmer",
     "Tu dois décliner tes vidéos dans 5-10+ langues",

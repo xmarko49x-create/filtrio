@@ -15,7 +15,7 @@ const DATES = {
   accueil: "30/12/2026",
   hubs: "30/12/2026", // catalogue, comparatifs, YouTube, TikTok (prix repris des fiches)
   statistiques: "06/11/2026",
-  bancEssai: "31/12/2026",
+  bancEssai: "01/01/2027",
   methode: "30/12/2026",
   lexique: "02/10/2026",
   alternativesSubmagic: "06/11/2026",

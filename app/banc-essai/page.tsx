@@ -14,7 +14,7 @@ import { AuthorBio } from "@/components/AuthorBio";
 import VideoTest from "@/components/VideoTest";
 import AudioTest from "@/components/AudioTest";
 
-const LAST_UPDATED = "31/12/2026";
+const LAST_UPDATED = "01/01/2027";
 
 /**
  * Tests de première main qui n'entrent PAS dans le tableau comparatif,
@@ -23,6 +23,29 @@ const LAST_UPDATED = "31/12/2026";
  * reviendrait à comparer des choses incomparables.
  */
 const AUTRES_TESTS = [
+  {
+    slug: "heygen",
+    nom: "HeyGen",
+    date: "01/01/2027",
+    resume:
+      "Le même texte français que celui soumis à ElevenLabs, lu cette fois par un avatar vidéo, sur un compte gratuit. L'outil détecte le français tout seul et le signale par un discret « Detected », là où ElevenLabs affichait un avertissement. Les montants, la date et le rapport 16:9 passent ; la phrase à homographes échoue. La vidéo obtenue est publiée ici.",
+    protocole:
+      "Avatar vidéo, pas montage de clips : la source est un texte et non la vidéo commune. Plan gratuit, trois vidéos par mois, filigrane imposé et export limité à 720p. Réglages laissés par défaut, accent d'origine de l'avatar conservé.",
+    video: {
+      src: "/tests/2027-01-01/heygen-export-720x1280.mp4",
+      poster: "/tests/2027-01-01/heygen-export-720x1280-poster.jpg",
+      titre: "HeyGen, plan gratuit, réglages par défaut",
+      meta: "720 × 1280 · 23 s",
+      legende: (
+        <>
+          <strong className="text-slate-100">Testé.</strong>{" "}Le fichier
+          téléchargé depuis le plan gratuit, sans retouche. Filigrane HeyGen
+          incrusté. Écoute la dernière phrase : « les poules du couvent
+          couvent », les deux mots sont prononcés à l&apos;identique.
+        </>
+      ),
+    },
+  },
   {
     slug: "elevenlabs",
     nom: "ElevenLabs",
@@ -37,7 +60,7 @@ const AUTRES_TESTS = [
       duree: "23 s · MP3 44,1 kHz mono",
       legende: (
         <>
-          <strong className="text-slate-100">Testé.</strong> Le fichier exporté
+          <strong className="text-slate-100">Testé.</strong>{" "}Le fichier exporté
           pendant la session, sans retouche. Écoute les montants en euros, la
           date « 24/08/2026 », le format « 16:9 » et la dernière phrase : « les
           poules du couvent couvent ».
@@ -142,6 +165,16 @@ export default function BancEssaiPage() {
       cheminVignette: "/tests/2026-08-21/opusclip-export-720x1280-poster.jpg",
       produitLe: "2026-08-21",
       dureeSecondes: 70,
+      pageUrl: "/banc-essai",
+    }),
+    getVideoObjectSchema({
+      nom: "Avatar vidéo produit par HeyGen lisant un texte français",
+      description:
+        "Résultat livré par HeyGen sur son plan gratuit, le 1er janvier 2027 : avatar vidéo lisant un texte français de 272 caractères, filigrane de l'outil incrusté, export limité à 720p.",
+      cheminFichier: "/tests/2027-01-01/heygen-export-720x1280.mp4",
+      cheminVignette: "/tests/2027-01-01/heygen-export-720x1280-poster.jpg",
+      produitLe: "2027-01-01",
+      dureeSecondes: 24,
       pageUrl: "/banc-essai",
     }),
     getAudioObjectSchema({
@@ -417,7 +450,7 @@ export default function BancEssaiPage() {
             meta="1080 × 1920 · 10 s"
             caption={
               <>
-                <strong className="text-slate-100">Testé.</strong> Clip vertical
+                <strong className="text-slate-100">Testé.</strong>{" "}Clip vertical
                 sous-titré en français, mots-clés surlignés, bandeau de titre
                 ajouté par l&apos;outil.{" "}
                 <strong className="text-slate-100">
@@ -434,7 +467,7 @@ export default function BancEssaiPage() {
             meta="720 × 1280 · 1 min 10"
             caption={
               <>
-                <strong className="text-slate-100">Testé.</strong> Clip vertical
+                <strong className="text-slate-100">Testé.</strong>{" "}Clip vertical
                 sous-titré en français, obtenu sur le plan gratuit et sans
                 paiement.{" "}
                 <strong className="text-slate-100">
@@ -493,6 +526,15 @@ export default function BancEssaiPage() {
                 {/* La preuve est écoutable ici même : obliger le visiteur à
                     ouvrir la fiche pour entendre le résultat, c'est perdre la
                     moitié des gens en chemin. */}
+                {t.video && (
+                  <VideoTest
+                    src={t.video.src}
+                    poster={t.video.poster}
+                    titre={t.video.titre}
+                    meta={t.video.meta}
+                    caption={t.video.legende}
+                  />
+                )}
                 {t.audio && (
                   <AudioTest
                     src={t.audio.src}

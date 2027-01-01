@@ -11,7 +11,7 @@ import FigureTest from "@/components/FigureTest";
 export const submagicFiche: FicheData = {
   slug: "submagic",
   hero: {
-    h1: "Submagic : l'avis complet en 2026",
+    h1: "Submagic : l'avis complet",
     tagline:
       "Un outil rapide pour produire des shorts visuellement propres, avec une interface simple et une prise en main en quelques clics.",
     badges: [

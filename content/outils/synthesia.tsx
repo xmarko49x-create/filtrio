@@ -5,7 +5,7 @@ import { SCORING_BY_SLUG } from "@/lib/scoring";
 export const synthesiaFiche: FicheData = {
   slug: "synthesia",
   hero: {
-    h1: "Synthesia : l'avis complet en 2026",
+    h1: "Synthesia : l'avis complet",
     tagline:
       "Référence B2B des avatars IA vidéo. Fortune 500, conformité SOC 2/GDPR, 140+ langues, intégrations LMS. Voici pour qui il vaut son prix, pour qui il ne vaut pas.",
     badges: [

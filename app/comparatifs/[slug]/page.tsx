@@ -31,7 +31,7 @@ export async function generateMetadata(props: {
       : `${meta.titre} en 2026. ${baseDesc} Verdict tranché, prix, alternatives et cas d'usage détaillés.`);
 
   // Title : override par comparatif si défini, sinon template générique.
-  const baseTitle = meta.metaTitle ?? `${meta.titre} : lequel choisir en 2026 ?`;
+  const baseTitle = meta.metaTitle ?? `${meta.titre} : lequel choisir ?`;
 
   return {
     title: baseTitle,

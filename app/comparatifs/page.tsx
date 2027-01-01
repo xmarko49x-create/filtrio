@@ -9,7 +9,7 @@ import { COMPARATIFS } from "@/lib/comparatifs";
 import { getOutil } from "@/lib/outils";
 
 export const metadata: Metadata = {
-  title: "Tous les comparatifs d'outils IA vidéo, duels et verdicts 2026",
+  title: "Tous les comparatifs d'outils IA vidéo, duels et verdicts",
   description:
     "11 duels 1 contre 1 (OpusClip vs Submagic, VidIQ vs TubeBuddy, ElevenLabs vs HeyGen...), les alternatives à Submagic et le grand comparatif shorts. Un verdict clair par profil, à chaque fois.",
   alternates: {
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "fr_FR",
     siteName: "Filtrio",
-    title: "Tous les comparatifs d'outils IA vidéo, duels et verdicts 2026, Filtrio",
+    title: "Tous les comparatifs d'outils IA vidéo, duels et verdicts, Filtrio",
     description:
       "11 duels 1 contre 1 (OpusClip vs Submagic, VidIQ vs TubeBuddy, ElevenLabs vs HeyGen...), les alternatives à Submagic et le grand comparatif shorts. Un verdict clair par profil, à chaque fois.",
     url: "/comparatifs",

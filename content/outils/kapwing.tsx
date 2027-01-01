@@ -5,7 +5,7 @@ import { SCORING_BY_SLUG } from "@/lib/scoring";
 export const kapwingFiche: FicheData = {
   slug: "kapwing",
   hero: {
-    h1: "Kapwing : l'avis complet en 2026",
+    h1: "Kapwing : l'avis complet",
     tagline:
       "Éditeur vidéo web spécialisé collaboration équipe. Édition simultanée, commentaires temps réel, workflows d'approbation. Voici pour qui c'est le choix évident et pour qui non.",
     badges: [

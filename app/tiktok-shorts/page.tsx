@@ -6,7 +6,7 @@ import Newsletter from "@/components/Newsletter";
 import PlateformeSection from "@/components/PlateformeSection";
 
 export const metadata: Metadata = {
-  title: "Outils IA pour TikTok en 2026 : sous-titres, clips et voix",
+  title: "Outils IA pour TikTok : sous-titres, clips et voix",
   description:
     "Sélection 2026 des meilleurs outils IA pour créateurs TikTok/Shorts/Reels : sous-titres viraux FR, découpe auto, éditeur gratuit, voix IA.",
   alternates: { canonical: "/tiktok-shorts" },
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "fr_FR",
     siteName: "Filtrio",
-    title: "Outils IA pour TikTok en 2026 : sous-titres, clips et voix, Filtrio",
+    title: "Outils IA pour TikTok : sous-titres, clips et voix, Filtrio",
     description:
       "Sélection 2026 des meilleurs outils IA pour créateurs TikTok/Shorts/Reels : sous-titres viraux FR, découpe auto, éditeur gratuit, voix IA.",
     url: "/tiktok-shorts",

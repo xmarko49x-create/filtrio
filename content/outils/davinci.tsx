@@ -5,7 +5,7 @@ import { SCORING_BY_SLUG } from "@/lib/scoring";
 export const davinciFiche: FicheData = {
   slug: "davinci",
   hero: {
-    h1: "DaVinci Resolve : l'avis complet en 2026",
+    h1: "DaVinci Resolve : l'avis complet",
     tagline:
       "Éditeur vidéo pro utilisé par Hollywood. Version gratuite quasi illimitée, Studio à 255 € (295 $) en licence à vie (pas d'abonnement). Color grading de référence, Fusion VFX intégré. Voici pour qui c'est un investissement qui paie.",
     badges: [

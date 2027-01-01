@@ -5,7 +5,7 @@ import { SCORING_BY_SLUG } from "@/lib/scoring";
 export const descriptFiche: FicheData = {
   slug: "descript",
   hero: {
-    h1: "Descript : l'avis complet en 2026",
+    h1: "Descript : l'avis complet",
     tagline:
       "L'édition textuelle révolutionnaire : tu modifies ta vidéo en éditant sa transcription. Studio Sound, clone vocal personnalisé, enregistrement à distance intégré. Voici pour qui il vaut son prix.",
     badges: [

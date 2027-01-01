@@ -5,7 +5,7 @@ import { SCORING_BY_SLUG } from "@/lib/scoring";
 export const invideoFiche: FicheData = {
   slug: "invideo",
   hero: {
-    h1: "InVideo : l'avis complet en 2026",
+    h1: "InVideo : l'avis complet",
     tagline:
       "Plateforme vidéo IA qui se présente désormais comme un « éditeur vidéo agentique » : des agents IA génèrent et montent la vidéo à partir de ton script ou de ton prompt. Modèle à crédits par siège, voix off multilingue, stock, API. Voici pour qui il a du sens en 2026.",
     badges: [

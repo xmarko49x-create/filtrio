@@ -5,7 +5,7 @@ import { SCORING_BY_SLUG } from "@/lib/scoring";
 export const vidiqFiche: FicheData = {
   slug: "vidiq",
   hero: {
-    h1: "VidIQ : l'avis complet en 2026",
+    h1: "VidIQ : l'avis complet",
     tagline:
       "Concurrent moderne de TubeBuddy, data-driven avec une forte composante IA. Trend Alerts, AI Coach, scoring SEO en temps réel. Plan gratuit réellement utilisable. Voici le verdict.",
     badges: [

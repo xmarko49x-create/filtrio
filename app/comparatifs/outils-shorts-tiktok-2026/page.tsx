@@ -11,7 +11,7 @@ import { getOutilOrThrow, type Outil } from "@/lib/outils";
 import { getFaqPageSchema, getBreadcrumbSchema } from "@/lib/schema";
 
 const SLUG = "outils-shorts-tiktok-2026";
-const TITLE = "Meilleur outil pour Shorts en 2026 : 7 solutions comparées";
+const TITLE = "Meilleur outil pour Shorts : 8 solutions comparées";
 const SUBTITLE =
   "Submagic, OpusClip, CapCut, Descript, Veed, Kapwing, GPT-Video et Klap comparés sur 12 critères : prix, sous-titres français, clipping, export et verdict par profil.";
 const LAST_CHECK = "23/11/2026";

@@ -5,7 +5,7 @@ import { SCORING_BY_SLUG } from "@/lib/scoring";
 export const riversideFiche: FicheData = {
   slug: "riverside",
   hero: {
-    h1: "Riverside.fm : l'avis complet en 2026",
+    h1: "Riverside.fm : l'avis complet",
     tagline:
       "Référence de l'enregistrement podcast et interview à distance. Positionnement qualité studio grâce à l'enregistrement local séparé de chaque participant.",
     badges: [

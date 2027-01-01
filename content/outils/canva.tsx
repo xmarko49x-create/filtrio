@@ -5,7 +5,7 @@ import { SCORING_BY_SLUG } from "@/lib/scoring";
 export const canvaFiche: FicheData = {
   slug: "canva",
   hero: {
-    h1: "Canva : l'avis complet en 2026",
+    h1: "Canva : l'avis complet",
     tagline:
       "Le couteau suisse du design pour créateurs. 180M+ utilisateurs, Magic Design IA, templates massifs, édition vidéo légère. Voici pour qui c'est le choix idéal.",
     badges: [

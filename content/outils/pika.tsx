@@ -5,7 +5,7 @@ import { SCORING_BY_SLUG } from "@/lib/scoring";
 export const pikaFiche: FicheData = {
   slug: "pika",
   hero: {
-    h1: "Pika : l'avis complet en 2026",
+    h1: "Pika : l'avis complet",
     tagline:
       "Génération vidéo IA accessible. Modèle Pika 2.5, effets Pikaffects, accès image-to-video et text-to-video à un prix nettement inférieur à Runway. Pour qui veut tester la création vidéo IA sans casser sa banque.",
     badges: [

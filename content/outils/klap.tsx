@@ -6,7 +6,7 @@ import FigureTest from "@/components/FigureTest";
 export const klapFiche: FicheData = {
   slug: "klap",
   hero: {
-    h1: "Klap : notre avis après un test de l'essai gratuit en 2026",
+    h1: "Klap : notre avis après un test de l'essai gratuit",
     tagline:
       "Le clipper IA français qui transforme une vidéo longue en shorts avec de bons sous-titres et des intégrations poussées, mais un essai gratuit très limité. Nous l'avons testé le 23 novembre 2026 sur la même vidéo française que les autres outils de notre banc d'essai.",
     badges: [

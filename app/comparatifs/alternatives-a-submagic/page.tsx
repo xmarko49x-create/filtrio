@@ -10,7 +10,7 @@ import { TrackedAffiliateLink } from "@/components/TrackedAffiliateLink";
 export const metadata: Metadata = {
   title: {
     absolute:
-      "Alternative à Submagic : 6 outils pour sous-titrer et monter des shorts en 2026",
+      "Alternative à Submagic : 6 outils pour sous-titrer et monter des shorts",
   },
   description:
     "5 alternatives sérieuses à Submagic pour sous-titrer et monter des shorts, comparées à Submagic comme référence : forces, limites, prix et niveau de sous-titrage en français.",
@@ -208,7 +208,7 @@ export default function AlternativesASubmagicPage() {
         </div>
         <h1 className="text-4xl md:text-5xl font-bold leading-[1.1] mb-6 tracking-tight">
           Alternative à <span className="text-amber-400">Submagic</span> : les
-          6 outils sérieux en 2026
+          6 outils sérieux
         </h1>
         <p className="text-xl text-slate-400 leading-relaxed mb-8 max-w-3xl">
           5 alternatives sérieuses à Submagic, avec Submagic comme point de
@@ -639,7 +639,7 @@ export default function AlternativesASubmagicPage() {
           <div className="space-y-4">
             <details className="group bg-slate-900 border border-slate-800 rounded-xl p-6 open:border-amber-500/30">
               <summary className="font-semibold cursor-pointer list-none flex justify-between items-center">
-                <span>Submagic vaut-il encore son abonnement en 2026 ?</span>
+                <span>Submagic vaut-il encore son abonnement ?</span>
                 <span className="faq-chevron transition-transform text-amber-400">+</span>
               </summary>
               <div className="text-slate-400 mt-4 leading-relaxed">

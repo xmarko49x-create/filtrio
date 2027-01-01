@@ -5,7 +5,7 @@ import { SCORING_BY_SLUG } from "@/lib/scoring";
 export const heygenFiche: FicheData = {
   slug: "heygen",
   hero: {
-    h1: "HeyGen : l'avis complet en 2026",
+    h1: "HeyGen : l'avis complet",
     tagline:
       "Plateforme d'avatars IA vidéo spécialisée dans le contenu marketing multilingue et la formation scalable. Custom Digital Twins, 700+ Stock Video Avatars sur Creator, sync labiale Video Translation multilingue. Voici pour qui il vaut son prix.",
     badges: [

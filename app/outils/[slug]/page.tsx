@@ -30,7 +30,7 @@ export async function generateMetadata(props: {
 
   // Title : override par fiche si défini, sinon template générique.
   const baseTitle =
-    outil.metaTitle ?? `${outil.name} avis 2026 : prix, fonctionnalités, alternatives`;
+    outil.metaTitle ?? `${outil.name} : avis, prix, fonctionnalités et alternatives`;
 
   return {
     title: baseTitle,

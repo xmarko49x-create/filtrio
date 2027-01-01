@@ -8,7 +8,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { OUTILS } from "@/lib/outils";
 
 export const metadata: Metadata = {
-  title: "Tous les outils IA pour créateurs vidéo en 2026",
+  title: "Tous les outils IA pour créateurs vidéo",
   description:
     "Catalogue filtrable de 20 outils IA analysés sur 6 critères. Filtre par catégorie, plan gratuit, recherche par nom. Score éditorial transparent.",
   alternates: { canonical: "/outils" },

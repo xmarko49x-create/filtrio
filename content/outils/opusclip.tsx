@@ -11,7 +11,7 @@ import FigureTest from "@/components/FigureTest";
 export const opusclipFiche: FicheData = {
   slug: "opusclip",
   hero: {
-    h1: "OpusClip : l'avis complet en 2026",
+    h1: "OpusClip : l'avis complet",
     tagline:
       "Le spécialiste incontournable de la découpe IA de long format en shorts. Plan gratuit récurrent, score viralité prédictif, intégrations massives. Voici pour qui il vaut son prix.",
     badges: [

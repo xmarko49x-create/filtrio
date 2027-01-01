@@ -5,7 +5,7 @@ export const podcastEnregistrementDistant: CasUsageData = {
   slug: "podcast-enregistrement-distant",
   gagnantSlug: "riverside",
   hero: {
-    h1: "Enregistrer un podcast à distance : 5 outils comparés en 2026",
+    h1: "Enregistrer un podcast à distance : 5 outils comparés",
     tagline:
       "Tu veux enregistrer un podcast ou une interview avec un invité à distance, en qualité studio, sans Zoom qui compresse l'audio. Voici notre classement des outils qui livrent la meilleure qualité, le gagnant, et les pièges à éviter.",
     tempsLecture: 6,

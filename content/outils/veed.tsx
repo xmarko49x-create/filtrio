@@ -5,7 +5,7 @@ import { SCORING_BY_SLUG } from "@/lib/scoring";
 export const veedFiche: FicheData = {
   slug: "veed",
   hero: {
-    h1: "Veed : l'avis complet en 2026",
+    h1: "Veed : l'avis complet",
     tagline:
       "Éditeur vidéo web tout-en-un pensé pour les pros. Sous-titres auto, transcription, redimensionnement, enregistrement webcam. Voici pour qui c'est le bon compromis.",
     badges: [

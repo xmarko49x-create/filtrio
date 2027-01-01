@@ -5,7 +5,7 @@ import { SCORING_BY_SLUG } from "@/lib/scoring";
 export const pictoryFiche: FicheData = {
   slug: "pictory",
   hero: {
-    h1: "Pictory : l'avis complet en 2026",
+    h1: "Pictory : l'avis complet",
     tagline:
       "Outil de script-to-video orienté marketing et formation. Transforme un texte, un article de blog ou un script en vidéo automatiquement, avec stock vidéo et voix IA intégrées.",
     badges: [

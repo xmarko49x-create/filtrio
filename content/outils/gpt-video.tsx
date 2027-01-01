@@ -11,7 +11,7 @@ import FigureTest from "@/components/FigureTest";
 export const gptVideoFiche: FicheData = {
   slug: "gpt-video",
   hero: {
-    h1: "GPT-Video : notre avis après un test complet en 2026",
+    h1: "GPT-Video : notre avis après un test complet",
     tagline:
       "Un outil en ligne qui transforme une vidéo longue en clips verticaux sous-titrés, avec une note et une explication détaillée pour chaque clip. Nous l'avons testé le 10 novembre 2026 sur la même vidéo française que les autres outils de notre banc d'essai : ce qui marche, ce qui coûte, et ce qu'il faut régler.",
     badges: [

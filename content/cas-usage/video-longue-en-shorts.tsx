@@ -11,7 +11,7 @@ export const videoLongueEnShorts: CasUsageData = {
   slug: "video-longue-en-shorts",
   gagnantSlug: "opusclip",
   hero: {
-    h1: "Transformer une vidéo longue en shorts : 6 outils comparés en 2026",
+    h1: "Transformer une vidéo longue en shorts : 6 outils comparés",
     tagline:
       "Tu as un podcast, un live ou une conférence d'une à deux heures à recycler en shorts verticaux pour TikTok, Reels ou YouTube Shorts. Voici notre classement des outils qui livrent le meilleur résultat, le gagnant, et les pièges à éviter.",
     tempsLecture: 6,

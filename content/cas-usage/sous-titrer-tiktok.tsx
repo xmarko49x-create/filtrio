@@ -5,7 +5,7 @@ export const sousTitrerTiktok: CasUsageData = {
   slug: "sous-titrer-tiktok",
   gagnantSlug: "submagic",
   hero: {
-    h1: "Sous-titrer une vidéo TikTok : 5 outils IA comparés en 2026",
+    h1: "Sous-titrer une vidéo TikTok : 5 outils IA comparés",
     tagline:
       "Tu veux des sous-titres stylés en français sur tes TikTok, sans passer 30 minutes par vidéo à les ajuster. Voici notre classement des outils qui livrent le meilleur rendu FR, le gagnant, et les pièges à éviter.",
     tempsLecture: 5,

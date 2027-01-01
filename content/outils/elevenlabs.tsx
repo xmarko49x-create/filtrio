@@ -7,7 +7,7 @@ import AudioTest from "@/components/AudioTest";
 export const elevenlabsFiche: FicheData = {
   slug: "elevenlabs",
   hero: {
-    h1: "ElevenLabs : l'avis complet en 2026",
+    h1: "ElevenLabs : l'avis complet",
     tagline:
       "Référence de la voix IA, particulièrement convaincante en français. Clonage vocal, doublage multilingue, API solide. Voici pour qui il vaut son prix, pour qui il ne vaut pas.",
     badges: [
@@ -72,6 +72,19 @@ export const elevenlabsFiche: FicheData = {
             banc d&apos;essai comparatif
           </Link>
           , qui ne compare que des offres gratuites.
+        </p>
+        <p>
+          Cela dit, ce que tu vas entendre n&apos;est probablement pas réservé
+          aux comptes payants. D&apos;après la page tarifs d&apos;ElevenLabs,
+          ce qui sépare les paliers est le nombre de crédits mensuels, le type
+          de clonage vocal et la qualité audio à partir du palier Pro : elle
+          n&apos;annonce pas de moteur de synthèse différent pour le plan
+          gratuit. Le rendu vocal de l&apos;extrait ci-dessous devrait donc
+          être celui qu&apos;obtient aussi un compte gratuit, à deux réserves
+          près : le quota de 10 000 crédits y limite fortement le volume, et la
+          licence commerciale n&apos;y est pas incluse. Nous l&apos;écrivons
+          d&apos;après leur documentation, pas d&apos;après une vérification de
+          notre part.
         </p>
         <p>Deux repères reviennent dans les légendes :</p>
         <ul className="list-disc pl-6 space-y-2">

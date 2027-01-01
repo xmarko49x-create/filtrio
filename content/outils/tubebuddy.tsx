@@ -5,7 +5,7 @@ import { SCORING_BY_SLUG } from "@/lib/scoring";
 export const tubebuddyFiche: FicheData = {
   slug: "tubebuddy",
   hero: {
-    h1: "TubeBuddy : l'avis complet en 2026",
+    h1: "TubeBuddy : l'avis complet",
     tagline:
       "L'extension historique du SEO YouTube. Tests A/B de miniatures, analyse concurrence, bulk edit. Voici pour qui elle vaut son prix, pour qui elle ne vaut pas.",
     badges: [

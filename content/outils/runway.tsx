@@ -5,7 +5,7 @@ import { SCORING_BY_SLUG } from "@/lib/scoring";
 export const runwayFiche: FicheData = {
   slug: "runway",
   hero: {
-    h1: "Runway : l'avis complet en 2026",
+    h1: "Runway : l'avis complet",
     tagline:
       "Référence de la génération vidéo IA premium. Modèles maison Gen-4, Gen-4.5 et Aleph, intégration de plusieurs modèles tiers (Google Veo, Kling, etc., la liste évolue régulièrement sur runwayml.com), écosystème d'applications d'édition, utilisé par les studios Hollywood. Voici pour qui il vaut son prix.",
     badges: [

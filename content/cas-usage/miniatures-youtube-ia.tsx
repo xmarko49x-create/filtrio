@@ -5,7 +5,7 @@ export const miniaturesYoutubeIa: CasUsageData = {
   slug: "miniatures-youtube-ia",
   gagnantSlug: "canva",
   hero: {
-    h1: "Miniatures YouTube IA : 5 outils comparés en 2026",
+    h1: "Miniatures YouTube IA : 5 outils comparés",
     tagline:
       "Tu veux des miniatures YouTube qui attirent le clic, générées en quelques minutes avec l'IA. Voici notre classement 2026 des outils qui livrent le meilleur rendu, le gagnant, et les pièges à éviter pour ton CTR.",
     tempsLecture: 6,

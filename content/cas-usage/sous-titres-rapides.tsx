@@ -5,7 +5,7 @@ export const sousTitresRapides: CasUsageData = {
   slug: "sous-titres-rapides",
   gagnantSlug: "submagic",
   hero: {
-    h1: "Sous-titres automatiques : 5 outils IA comparés en 2026",
+    h1: "Sous-titres automatiques : 5 outils IA comparés",
     tagline:
       "Tu veux des sous-titres automatiques en français en moins de 2 minutes par vidéo, sans sacrifier la qualité. Voici notre classement des outils qui livrent le rendu le plus rapide, le gagnant, et les pièges à éviter.",
     tempsLecture: 5,

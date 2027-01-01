@@ -68,7 +68,7 @@ export interface Outil {
    * Sert à annoncer "Notre test" plutôt que "Notre avis" dans les cartes.
    */
   testeLe?: string;
-  /** Override du <title> SEO. Sinon template "{name} avis 2026 : prix, fonctionnalités, alternatives". */
+  /** Override du <title> SEO. Sinon template "{name} : avis, prix, fonctionnalités et alternatives". */
   metaTitle?: string;
   /** Override de la meta description SEO. Sinon description générée (prix + score + tagline). */
   metaDescription?: string;
@@ -139,7 +139,7 @@ export const OUTILS: Outil[] = [
     name: "Runway",
     score: 8.5,
     color: "purple",
-    metaTitle: "Runway avis 2026 : prix, qualité de la vidéo IA et alternatives",
+    metaTitle: "Runway : avis, prix, qualité de la vidéo IA et alternatives",
     tagline: "Création vidéo IA premium",
     category: "generation-video",
     priceFrom: "À partir de 12 $/mois",
@@ -243,7 +243,7 @@ export const OUTILS: Outil[] = [
     score: 7.8,
     color: "sky",
     tagline: "Éditeur gratuit",
-    metaTitle: "CapCut Desktop : avis 2026, test complet, prix et limites",
+    metaTitle: "CapCut Desktop : avis, test complet, prix et limites",
     metaDescription:
       "CapCut Desktop testé sur une vraie vidéo française : 24 captures commentées, fonctions gratuites et Pro, prix 2026 et sous-titres bloqués à l'export.",
     category: "editeur",
@@ -329,7 +329,7 @@ export const OUTILS: Outil[] = [
     // Le panel reste figé par édition : Klap rejoindra la prochaine.
     horsObservatoire: true,
     metaTitle:
-      "Klap : avis 2026, test de l'essai gratuit, prix et limites",
+      "Klap : avis, test de l'essai gratuit, prix et limites",
     metaDescription:
       "Nous avons testé Klap le 23/11/2026 sur une vidéo française, essai gratuit : sous-titres justes, recadrage 9:16, mais aucun fichier téléchargeable sans abonnement.",
   },

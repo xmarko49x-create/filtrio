@@ -5,7 +5,7 @@ import Newsletter from "@/components/Newsletter";
 import PlateformeSection from "@/components/PlateformeSection";
 
 export const metadata: Metadata = {
-  title: "Outils IA pour YouTube en 2026 : SEO, miniatures et Shorts",
+  title: "Outils IA pour YouTube : SEO, miniatures et Shorts",
   description:
     "Les meilleurs outils IA pour YouTube en 2026 : VidIQ, TubeBuddy, Canva, OpusClip et alternatives comparés pour le SEO, les miniatures et les Shorts.",
   alternates: { canonical: "/youtube" },
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "fr_FR",
     siteName: "Filtrio",
-    title: "Outils IA pour YouTube en 2026 : SEO, miniatures et Shorts, Filtrio",
+    title: "Outils IA pour YouTube : SEO, miniatures et Shorts, Filtrio",
     description:
       "Les meilleurs outils IA pour YouTube en 2026 : VidIQ, TubeBuddy, Canva, OpusClip et alternatives comparés pour le SEO, les miniatures et les Shorts.",
     url: "/youtube",

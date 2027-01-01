@@ -5,7 +5,7 @@ export const submagicOuOpusclipShortsFr: CasUsageData = {
   slug: "submagic-ou-opusclip-shorts-fr",
   gagnantSlug: "submagic",
   hero: {
-    h1: "Submagic ou OpusClip pour des shorts en français ? Le verdict 2026",
+    h1: "Submagic ou OpusClip pour des shorts en français ? Le verdict",
     tagline:
       "C'est la question qui revient le plus chez les créateurs FR. Les deux outils sont excellents mais ne résolvent pas le même problème. Voici le choix guidé en 4 questions pour savoir lequel prendre, ou quand utiliser les deux.",
     tempsLecture: 5,

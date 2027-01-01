@@ -12,11 +12,11 @@ const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.filtrio.fr";
  * ignore les lastmod qui changent à chaque build.
  */
 const DATES = {
-  accueil: "30/12/2026",
+  accueil: "01/01/2027",
   hubs: "30/12/2026", // catalogue, comparatifs, YouTube, TikTok (prix repris des fiches)
   statistiques: "06/11/2026",
   bancEssai: "01/01/2027",
-  methode: "30/12/2026",
+  methode: "01/01/2027",
   lexique: "02/10/2026",
   alternativesSubmagic: "06/11/2026",
   outilsShorts: "10/11/2026",

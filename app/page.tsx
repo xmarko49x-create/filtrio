@@ -109,11 +109,11 @@ const HOME_FAQ: { question: string; answer: React.ReactNode }[] = [
     question: "Vous testez vraiment les outils ?",
     answer: (
       <>
-        Oui, pour une partie d&apos;entre eux. Six outils ont déjà été
+        Oui, pour une partie d&apos;entre eux. Sept outils ont déjà été
         manipulés selon un protocole public. Cinq sur le même fichier vidéo et
         avec les réglages par défaut : OpusClip, Submagic, CapCut, GPT-Video et
-        Klap. Le sixième, ElevenLabs, sur un texte français, puisqu&apos;il
-        fabrique une voix et non des clips. Les résultats, les captures et
+        Klap. Les deux autres, ElevenLabs et HeyGen, sur un même texte français,
+        puisqu&apos;ils fabriquent une voix et un avatar, pas des clips. Les résultats, les captures et
         l&apos;extrait audio sont sur notre banc d&apos;essai. Pour les autres
         outils, l&apos;évaluation repose encore sur l&apos;analyse documentaire
         et la prise en main des plans gratuits. Tout est détaillé sur la page

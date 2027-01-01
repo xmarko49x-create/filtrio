@@ -144,13 +144,15 @@ export default function MethodePage() {
               </p>
               <p>
                 Une session suit un protocole différent, et nous le signalons
-                sur la page concernée : ElevenLabs, le 30 décembre 2026. Comme
-                il s&apos;agit de synthèse vocale et non de montage, la source
-                n&apos;est pas la vidéo commune mais un texte français conçu
-                pour concentrer les difficultés de prononciation, et la session
-                a été menée depuis un compte payant. Ce test reste donc en
-                dehors du banc d&apos;essai, qui ne compare que des offres
-                gratuites.
+                sur la page concernée : ElevenLabs le 30 décembre 2026, et
+                HeyGen le 1er janvier 2027. Comme il s&apos;agit de synthèse
+                vocale et d&apos;avatar vidéo, et non de montage, la source
+                n&apos;est pas la vidéo commune mais un même texte français
+                conçu pour concentrer les difficultés de prononciation. La
+                session ElevenLabs a été menée depuis un compte payant, celle
+                de HeyGen depuis un compte gratuit. Ces deux tests restent en
+                dehors du tableau du banc d&apos;essai, qui compare une seule
+                tâche sur un seul fichier.
               </p>
               <p>
                 Chaque légende distingue trois statuts : ce qui a été utilisé
@@ -216,12 +218,19 @@ export default function MethodePage() {
                 >
                   Klap
                 </Link>{" "}
-                et d&apos;
+                , d&apos;
                 <Link
                   href="/outils/elevenlabs"
                   className="text-teal-400 hover:underline"
                 >
                   ElevenLabs
+                </Link>{" "}
+                et de{" "}
+                <Link
+                  href="/outils/heygen"
+                  className="text-cyan-400 hover:underline"
+                >
+                  HeyGen
                 </Link>
                 .
               </p>

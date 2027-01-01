@@ -320,8 +320,9 @@ export default function BancEssaiPage() {
           Les résultats.
         </h2>
         <p className="text-slate-400 mb-8">
-          Cinq outils ont reçu le même fichier vidéo. Un sixième, ElevenLabs,
-          a été testé sur un autre protocole et figure plus bas sur cette page.
+          Cinq outils ont reçu le même fichier vidéo. Deux autres, HeyGen et
+          ElevenLabs, ont été testés sur un protocole différent et figurent
+          plus bas sur cette page.
           Le tableau s&apos;allongera à chaque nouveau test de clips, à cette
           même adresse.
         </p>
